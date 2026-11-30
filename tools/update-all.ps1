@@ -6,18 +6,21 @@ $ROOT = "E:\codex_out\GROK\blog2"
 $AGG = "E:\codex_out\linux"
 $GIT = "D:\Program Files\git\cmd\git.exe"  # git 不在 PATH 里
 $CLASH = "D:\Program Files\Clash Party\Clash Party.exe"
-# node 也不能靠 PATH：计划任务环境下 PATH 里没有它（交互 shell 里的 node 指向豆包沙箱，任务里根本不存在）
-$NODE = "D:\Program Files\nodejs\node.exe"
+# node 也不能靠 PATH：计划任务环境下 PATH 里没有它（交互 shell 里的 node 指向豆包沙箱，任务里不存在）。
+# better-sqlite3 的二进制是 ABI 127（Node 22），所以固定用 E:\codex_out\node22 这份便携 Node 22，
+# 系统装的 v24 是 ABI 137，加载原生模块会 ERR_DLOPEN_FAILED。
+$NODE = "E:\codex_out\node22\node.exe"
 if (-not (Test-Path -LiteralPath $NODE)) {
-    $found = (Get-Command node -ErrorAction SilentlyContinue)
-    if ($found -and (Test-Path -LiteralPath $found.Source)) { $NODE = $found.Source } else { $NODE = "" }
+    foreach ($cand in @("D:\Program Files\nodejs\node.exe")) {
+        if (Test-Path -LiteralPath $cand) { $NODE = $cand; break }
+    }
 }
 $LOG = Join-Path $ROOT "logs\update.log"
 
 $null = New-Item -ItemType Directory -Path (Join-Path $ROOT "logs") -Force
 function Log($msg) {
     $line = "[{0}] {1}" -f (Get-Date -Format "yyyy-MM-dd HH:mm:ss"), $msg
-    Add-Content -LiteralPath $LOG -Value $line -Encoding utf8
+    [IO.File]::AppendAllText($LOG, $line + [Environment]::NewLine, (New-Object Text.UTF8Encoding $false))
     Write-Host $line
 }
 function PortListening($port) {
