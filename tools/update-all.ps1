@@ -6,6 +6,12 @@ $ROOT = "E:\codex_out\GROK\blog2"
 $AGG = "E:\codex_out\linux"
 $GIT = "D:\Program Files\git\cmd\git.exe"  # git 不在 PATH 里
 $CLASH = "D:\Program Files\Clash Party\Clash Party.exe"
+# node 也不能靠 PATH：计划任务环境下 PATH 里没有它（交互 shell 里的 node 指向豆包沙箱，任务里根本不存在）
+$NODE = "D:\Program Files\nodejs\node.exe"
+if (-not (Test-Path -LiteralPath $NODE)) {
+    $found = (Get-Command node -ErrorAction SilentlyContinue)
+    if ($found -and (Test-Path -LiteralPath $found.Source)) { $NODE = $found.Source } else { $NODE = "" }
+}
 $LOG = Join-Path $ROOT "logs\update.log"
 
 $null = New-Item -ItemType Directory -Path (Join-Path $ROOT "logs") -Force
@@ -19,6 +25,8 @@ function PortListening($port) {
 }
 
 Log "==== 更新开始 ===="
+Log "node: $(if ($NODE) { $NODE } else { '未找到' })"
+if (-not $NODE) { Log "找不到 node.exe，本次跳过"; exit 0 }
 
 # 1. Clash：Jina 必须走代理，7890 不在就直接拉起
 if (-not (PortListening 7890)) {
@@ -36,23 +44,29 @@ if (-not (PortListening 7890)) {
 if (PortListening 7890) { Log "Clash 就绪（7890）" } else { Log "警告：7890 仍未监听，抓取可能失败" }
 
 # 2. 聚合站：没起来就 node server.js（必须放在 Clash 之后，否则代理探测拿不到 7890）
+# 冷启动时服务端会先跑一轮抓取再监听端口，实测要 30-60 秒，所以这里最多等 2 分钟
 if (-not (PortListening 3000)) {
     Log "聚合站未运行，启动 server.js"
-    Start-Process -FilePath "node" -ArgumentList "server.js" -WorkingDirectory $AGG -WindowStyle Hidden
-    for ($i = 0; $i -lt 10; $i++) {
+    Start-Process -FilePath $NODE -ArgumentList "server.js" -WorkingDirectory $AGG -WindowStyle Hidden
+    for ($i = 0; $i -lt 60; $i++) {
         Start-Sleep -Seconds 2
-        try {
-            $null = Invoke-RestMethod -Uri "http://127.0.0.1:3000/api/state" -TimeoutSec 8
-            break
-        } catch { }
+        if (PortListening 3000) { Log "聚合站端口已监听（等待 $($i * 2 + 2) 秒）"; break }
     }
 }
 try {
     $state = Invoke-RestMethod -Uri "http://127.0.0.1:3000/api/state" -TimeoutSec 20
     Log "聚合站在线：round=$($state.round) ok=$($state.okSources)/$($state.totalSources)"
 } catch {
-    Log "聚合站不可用，本次跳过：$($_.Exception.Message)"
-    exit 0
+    # 端口起来了但首轮抓取还没结束时会超时，再给它 60 秒
+    Log "首次探测失败（$($_.Exception.Message)），再等 60 秒"
+    Start-Sleep -Seconds 60
+    try {
+        $state = Invoke-RestMethod -Uri "http://127.0.0.1:3000/api/state" -TimeoutSec 25
+        Log "聚合站恢复在线：round=$($state.round) ok=$($state.okSources)/$($state.totalSources)"
+    } catch {
+        Log "聚合站不可用，本次跳过：$($_.Exception.Message)"
+        exit 0
+    }
 }
 
 # 3. 触发抓取（服务端刷新要 2-4 分钟；刚启动服务时会自己先跑一轮，此时 POST 返回 409）
@@ -81,7 +95,7 @@ try {
 
 # 4. 补解析帖内网盘链接（刷新只解析最近 30 条）
 try {
-    $out = & node (Join-Path $AGG "tools\enrich-loop.mjs") 2>&1
+    $out = & $NODE (Join-Path $AGG "tools\enrich-loop.mjs") 2>&1
     Log ("补解析：" + (($out | Out-String).Trim() -replace "`r?`n", " | "))
 } catch {
     Log "补解析失败：$($_.Exception.Message)"
@@ -90,7 +104,7 @@ try {
 # 5. 同步小站（内部会重算 updates.json）
 Push-Location -LiteralPath $ROOT
 try {
-    $sync = & node "tools\sync-linuxdo.mjs" 2>&1
+    $sync = & $NODE "tools\sync-linuxdo.mjs" 2>&1
     $syncText = ($sync | Out-String).Trim()
     Log ("同步：" + ($syncText -replace "`r?`n", " "))
     if ($LASTEXITCODE -ne 0) {
