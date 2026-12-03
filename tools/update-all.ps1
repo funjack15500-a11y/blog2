@@ -46,6 +46,22 @@ if (-not (PortListening 7890)) {
 }
 if (PortListening 7890) { Log "Clash 就绪（7890）" } else { Log "警告：7890 仍未监听，抓取可能失败" }
 
+# 1.5 Jina 通道自检：r.jina.ai 只认海外出口 IP，节点掉回国内会直接 401（bad IP reputation），
+# 这时 linux.do 两个源必然全空，日志里说清楚，方便手工在 Clash 里换节点。
+$CURL = "C:\Windows\System32\curl.exe"
+if ((Test-Path -LiteralPath $CURL) -and (PortListening 7890)) {
+    $probe = & $CURL -s -o NUL -w "%{http_code}" --max-time 40 -x "http://127.0.0.1:7890" "https://r.jina.ai/https://example.com" 2>$null
+    if ($probe -eq "200") {
+        Log "Jina 通道正常（匿名 200）"
+    } elseif ($probe -eq "401" -or $probe -eq "403") {
+        Log "警告：Jina 拒绝匿名访问（HTTP $probe，出口 IP 信誉差），linux.do 两个源会失败，请在 Clash 里换到海外节点"
+    } elseif ($probe -eq "402") {
+        Log "警告：Jina 账户余额不足（HTTP 402）"
+    } else {
+        Log "警告：Jina 自检未通过（HTTP $probe），抓取可能不完整"
+    }
+}
+
 # 2. 聚合站：没起来就 node server.js（必须放在 Clash 之后，否则代理探测拿不到 7890）
 # 冷启动时服务端会先跑一轮抓取再监听端口，实测要 30-60 秒，所以这里最多等 2 分钟
 if (-not (PortListening 3000)) {
@@ -78,6 +94,8 @@ try {
     $before = ([regex]::Match($beforeRaw, '"lastRefresh":"([^"]*)"')).Groups[1].Value
     $refresh = Invoke-RestMethod -Uri "http://127.0.0.1:3000/api/refresh" -Method Post -TimeoutSec 600
     Log "刷新完成：round=$($refresh.round) ok=$($refresh.okSources)/$($refresh.totalSources) active=$($refresh.activeCount)"
+    $failed = @($refresh.sources | Where-Object { $_.status -ne "ok" } | ForEach-Object { "$($_.label)($($_.error))" })
+    if ($failed.Count -gt 0) { Log ("失败源：" + ($failed -join "；")) }
 } catch {
     Log "刷新请求未直接完成（$($_.Exception.Message)），等待服务端那轮跑完"
     for ($i = 0; $i -lt 48; $i++) {
