@@ -1,13 +1,71 @@
 {
-  "generatedAt": "2026-12-02T12:02:09.459Z",
+  "generatedAt": "2026-12-03T12:01:23.766Z",
   "windowDays": 7,
   "site": "https://resourceai.de5.net/",
   "total": 1073,
-  "changed": 187,
+  "changed": 188,
   "added": 87,
-  "updated": 34,
-  "removed": 66,
+  "updated": 33,
+  "removed": 68,
   "items": [
+    {
+      "title": "韩剧 信号 2016 第二个信号7号开播！",
+      "version": "全16集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/cc8025de1afd"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1l5W3ZZKTKTduNTpKwbtZ7Q?pwd=6666"
+      ],
+      "change": "removed",
+      "at": "2026-12-03T12:01:23.766Z"
+    },
+    {
+      "title": "槲寄生谋杀案 第三季",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/4c030ed3984e"
+      ],
+      "baidu": [],
+      "change": "removed",
+      "at": "2026-12-03T12:01:23.766Z"
+    },
+    {
+      "title": "灵境行者 2026",
+      "version": "更新15集 / 更至14集 / 更新14集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/0b491e68cf20",
+        "https://pan.quark.cn/s/1ba4e5a8714a",
+        "https://pan.quark.cn/s/1b70be0fc314",
+        "https://pan.quark.cn/s/4eb620f24b6b",
+        "https://pan.quark.cn/s/4a5c0d71925b"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1iCK0Rgxq5IwXA1ZcdOP-2w?pwd=8888",
+        "https://pan.baidu.com/s/1_kRUns6IDwMcEOd8cdcZTA?pwd=kn5u",
+        "https://pan.baidu.com/s/1MhAICgirBoaV3J6hnDKvbA?pwd=88k8",
+        "https://pan.baidu.com/s/1b41VyYYNy-v2OhmNXlaUVg?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "更至14集 / 更新14集",
+      "at": "2026-12-03T12:01:23.766Z"
+    },
+    {
+      "title": "信号 2016 第二个信号7号开播！",
+      "version": "全16集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/cc8025de1afd"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1l5W3ZZKTKTduNTpKwbtZ7Q?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-03T12:01:23.766Z"
+    },
     {
       "title": "罪蓝之路",
       "version": "全8集 / 全08集",
@@ -70,31 +128,6 @@
       ],
       "change": "updated",
       "prevVersion": "全26集",
-      "at": "2026-12-02T12:02:09.459Z"
-    },
-    {
-      "title": "韩剧 信号 2016 第二个信号7号开播！",
-      "version": "全16集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/cc8025de1afd"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1l5W3ZZKTKTduNTpKwbtZ7Q?pwd=6666"
-      ],
-      "change": "added",
-      "at": "2026-12-02T12:02:09.459Z"
-    },
-    {
-      "title": "槲寄生谋杀案 第三季",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/4c030ed3984e"
-      ],
-      "baidu": [],
-      "change": "updated",
-      "prevVersion": "— / 更新3集",
       "at": "2026-12-02T12:02:09.459Z"
     },
     {
@@ -1797,26 +1830,6 @@
       ],
       "baidu": [],
       "change": "removed",
-      "at": "2026-11-30T12:01:26.401Z"
-    },
-    {
-      "title": "灵境行者 2026",
-      "version": "更至14集 / 更新14集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/1ba4e5a8714a",
-        "https://pan.quark.cn/s/1b70be0fc314",
-        "https://pan.quark.cn/s/4eb620f24b6b",
-        "https://pan.quark.cn/s/4a5c0d71925b"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1iCK0Rgxq5IwXA1ZcdOP-2w?pwd=8888",
-        "https://pan.baidu.com/s/1_kRUns6IDwMcEOd8cdcZTA?pwd=kn5u",
-        "https://pan.baidu.com/s/1MhAICgirBoaV3J6hnDKvbA?pwd=88k8",
-        "https://pan.baidu.com/s/1b41VyYYNy-v2OhmNXlaUVg?pwd=6666"
-      ],
-      "change": "updated",
-      "prevVersion": "更至14集 / 更新14集",
       "at": "2026-11-30T12:01:26.401Z"
     },
     {
