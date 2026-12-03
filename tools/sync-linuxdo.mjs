@@ -12,7 +12,9 @@ const autoFile = path.join(root, "auto-resources.js");
 const endpoint = process.env.AGGREGATOR_URL || "http://127.0.0.1:3000/api/state";
 const MAX_KEEP = 420;
 
-const PROVIDER_FIELD = { 夸克网盘: "quark", 百度网盘: "baidu" };
+const PROVIDER_FIELD = { 夸克网盘: "quark", 百度网盘: "baidu", 阿里云盘: "aliyun" };
+const rowKey = (r) => `${r.title}|${r.quark || ""}|${r.baidu || ""}|${r.aliyun || ""}`;
+const blankLinks = () => ({ quark: "", baidu: "", aliyun: "" });
 
 function pickVersion(text) {
   const match = String(text).match(/[更全]\s*[至新]?\s*\d+\s*集/) || String(text).match(/更新\s*\d+\s*集/);
@@ -201,7 +203,7 @@ try {
 const rows = [];
 const seen = new Set();
 const push = (row) => {
-  const key = `${row.title}|${row.quark}|${row.baidu}`;
+  const key = rowKey(row);
   if (seen.has(key)) return;
   seen.add(key);
   rows.push(row);
@@ -226,21 +228,21 @@ for (const row of existingRows()) {
   if (/^\d{3,4}\s*(短剧|影视|电影|剧集|资源)/.test(title)) continue;
   // 「11.21 国剧 A、B、C」「11月21日短剧日更」这类多剧清单帖，一条顶十几部，会把列表刷成流水账
   if (/^\d{1,2}\.\d{1,2}\s*[^、]*、/.test(title) || /短剧日更/.test(title) || /^\d+(\s+\d+)+$/.test(title)) continue;
-  const key = `${title}|${row.quark}|${row.baidu}`;
+  const key = rowKey(row);
   if (seen.has(key)) continue;
   seen.add(key);
   rows.push({ ...row, title });
 }
 
 let added = 0;
-const skipped = { 迅雷: 0, 无夸克百度: 0, 非影视: 0, 无片名: 0 };
+const skipped = { 其他网盘: 0, 无链接: 0, 非影视: 0, 无片名: 0 };
 const skippedList = [];
 
 for (const item of netdisk) {
   const providers = item.share.filter((s) => PROVIDER_FIELD[s.provider]);
   if (!providers.length) {
-    if (item.share.length) skipped.迅雷++;
-    else skipped.无夸克百度++;
+    if (item.share.length) skipped.其他网盘++;
+    else skipped.无链接++;
     continue;
   }
   const title = tidyTitle(item.title);
@@ -290,9 +292,9 @@ for (const item of netdisk) {
 
   for (const share of providers) {
     const field = PROVIDER_FIELD[share.provider];
-    const row = { title, version, category, updated, quark: "", baidu: "" };
+    const row = { title, version, category, updated, ...blankLinks() };
     row[field] = share.url;
-    const key = `${title}|${row.quark}|${row.baidu}`;
+    const key = rowKey(row);
     if (seen.has(key)) continue;
     seen.add(key);
     rows.push(row);
@@ -344,7 +346,7 @@ const renamed = rows.map((row) => ({ ...row, title: canonTitle(row.title) }));
 const unique = [];
 const keys = new Set();
 for (const row of renamed) {
-  const key = `${row.title}|${row.quark}|${row.baidu}`;
+  const key = rowKey(row);
   if (keys.has(key)) continue;
   const category = String(row.category || "").includes("网盘资源") ? row.category : `网盘资源 · ${pickType(row.title)}`;
   keys.add(key);
