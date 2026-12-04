@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T12:01:24.036Z",
+  "generatedAt": "2026-12-04T12:03:27.729Z",
   "windowDays": 7,
   "site": "https://resourceai.de5.net/",
-  "total": 1070,
-  "changed": 233,
-  "added": 38,
-  "updated": 73,
+  "total": 1073,
+  "changed": 240,
+  "added": 47,
+  "updated": 71,
   "removed": 122,
   "items": [
     {
@@ -18,8 +18,8 @@
       "baidu": [
         "https://pan.baidu.com/s/1nV0Z_RuAhUiW_dmbkaTAKg?pwd=6666"
       ],
-      "change": "removed",
-      "at": "2026-12-04T12:01:24.036Z"
+      "change": "added",
+      "at": "2026-12-04T12:03:27.729Z"
     },
     {
       "title": "推荐 万妖图录传 第十五季",
@@ -32,8 +32,8 @@
       "baidu": [
         "https://https://pan.baidu.com/s/1Q075mOqYKPJqTif0_jurLg?pwd=6666"
       ],
-      "change": "removed",
-      "at": "2026-12-04T12:01:24.036Z"
+      "change": "added",
+      "at": "2026-12-04T12:03:27.729Z"
     },
     {
       "title": "大主宰",
@@ -43,16 +43,185 @@
         "https://pan.quark.cn/s/019005e7fbbd",
         "https://pan.quark.cn/s/ec064fcc48ca",
         "https://pan.quark.cn/s/ab6b5ed38f98",
-        "https://pan.quark.cn/s/560e8c98803e",
-        "https://https://pan.quark.cn/s/019005e7fbbd"
+        "https://pan.quark.cn/s/560e8c98803e"
       ],
       "baidu": [
-        "https://pan.baidu.com/s/1hDcf5IMiQ_7eqf3pztVG-Q?pwd=2rt5",
-        "https://https://pan.baidu.com/s/1hDcf5IMiQ_7eqf3pztVG-Q?pwd=2rt5"
+        "https://pan.baidu.com/s/1hDcf5IMiQ_7eqf3pztVG-Q?pwd=2rt5"
       ],
       "change": "updated",
       "prevVersion": "更至49集 / —",
-      "at": "2026-12-04T12:01:24.036Z"
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "斗罗大陆2 绝世唐门",
+      "version": "更181集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/00a89f7b0a06"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1zVhPW65rTpjaXPaSbUl72Q?pwd=8888"
+      ],
+      "change": "removed",
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "沧元图",
+      "version": "66 / — / 更至105集 / 更新105集",
+      "category": "已完结（电影 | 电视剧 | 动漫 | 综艺） / 网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/374e50023061",
+        "https://pan.quark.cn/s/2f5ddca3f7ee",
+        "https://pan.quark.cn/s/23a550986660",
+        "https://pan.quark.cn/s/e134797e312a"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/share/init?surl=X5SbCtDjJXgiQnhfopkq0Q&pwd=8888",
+        "https://pan.baidu.com/s/1EnQoJm4X7k3fXY4EEsJgEg?pwd=dyru",
+        "https://pan.baidu.com/s/1MMEOmtT1oqrjbEvBk_4z2w?pwd=mw56",
+        "https://pan.baidu.com/s/1gP2oVKHxo0v1TX27jzfyNw?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "66 / 更至105集 / — / 更新105集",
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "斗罗大陆Ⅱ：绝世唐门",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/602b7c35bcb8"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/12hDErCHYPE-G02-9p2W0Tg?pwd=51s4"
+      ],
+      "change": "removed",
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "冬季동절기 2026",
+      "version": "更新2集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/2e85f4f1ff23"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1baU9XaJtnrylRzP4QbTgNw?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "更新2集",
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "花样年华 2000 附 电影配乐SACD",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/a7ed03f876b0"
+      ],
+      "baidu": [],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "恋爱兄妹2 2026 2期",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/1c9efba8cd53"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/13IpH8xYTyTmB3Wrl9gh-dw?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "偷十亿的男孩？ 2026 AMZN DV",
+      "version": "全3集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/7088d3e8eb19"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1VHd9pkuvAt4r2A-3AccDkg?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "傲慢与偏见 Pride and Prejudice 2026",
+      "version": "全6集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/a3c295b28f2e"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/share/init?surl=3uiZu1ssh3QFdvzsX6GIWg&pwd=twqh"
+      ],
+      "change": "added",
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "夜曲",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [],
+      "baidu": [
+        "https://pan.baidu.com/s/1ucxN8kEvi_qUCYHbPY4SVw?pwd=x1cs"
+      ],
+      "change": "added",
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "G 怪奇.伊藤润二令人彻夜难眠的奇异故事",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [],
+      "baidu": [
+        "https://pan.baidu.com/s/11ZpV0HWM5YcRLUmnhAd3cw?pwd=6j9c"
+      ],
+      "change": "added",
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "中国璀璨文化",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [],
+      "baidu": [
+        "https://pan.baidu.com/s/12QclRgIlUDMJYURuwTDIFw?pwd=jhym"
+      ],
+      "change": "added",
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "爱之火 2026",
+      "version": "全6集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/4beb6a495fb0",
+        "https://pan.quark.cn/s/a75ddcb9d62f"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/share/init?surl=anfBiiOEQXzL6JGUnIxPVg&pwd=8888",
+        "https://pan.baidu.com/s/1cCgz7xmWLI_CHXI2jZe9QQ?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-04T12:03:27.729Z"
+    },
+    {
+      "title": "朱文锋 中医诊断学 湖南中医药大学 10GB",
+      "version": "全75集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/87188640d65b"
+      ],
+      "baidu": [],
+      "change": "added",
+      "at": "2026-12-04T12:03:27.729Z"
     },
     {
       "title": "斗罗大陆",
@@ -66,20 +235,6 @@
       ],
       "change": "updated",
       "prevVersion": "—",
-      "at": "2026-12-04T11:42:10.219Z"
-    },
-    {
-      "title": "斗罗大陆2 绝世唐门",
-      "version": "更181集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/00a89f7b0a06"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1zVhPW65rTpjaXPaSbUl72Q?pwd=8888"
-      ],
-      "change": "updated",
-      "prevVersion": "更181集",
       "at": "2026-12-04T11:42:10.219Z"
     },
     {
@@ -118,29 +273,6 @@
       ],
       "change": "updated",
       "prevVersion": "更新22集",
-      "at": "2026-12-04T11:41:29.718Z"
-    },
-    {
-      "title": "沧元图",
-      "version": "66 / 更至105集 / — / 更新105集",
-      "category": "已完结（电影 | 电视剧 | 动漫 | 综艺） / 网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/374e50023061",
-        "https://pan.quark.cn/s/2f5ddca3f7ee",
-        "https://pan.quark.cn/s/23a550986660",
-        "https://pan.quark.cn/s/e134797e312a",
-        "https://pan.quark.cn/s/77b1646eb075",
-        "https://https://pan.quark.cn/s/2f5ddca3f7ee"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1EnQoJm4X7k3fXY4EEsJgEg?pwd=dyru",
-        "https://pan.baidu.com/s/1MMEOmtT1oqrjbEvBk_4z2w?pwd=mw56",
-        "https://pan.baidu.com/s/1gP2oVKHxo0v1TX27jzfyNw?pwd=6666",
-        "https://pan.baidu.com/s/1X5SbCtDjJXgiQnhfopkq0Q?pwd=8888",
-        "https://https://pan.baidu.com/s/1EnQoJm4X7k3fXY4EEsJgEg?pwd=dyru"
-      ],
-      "change": "updated",
-      "prevVersion": "66 / 更至105集 / — / 更新105集",
       "at": "2026-12-04T11:41:29.718Z"
     },
     {
@@ -184,20 +316,6 @@
       ],
       "change": "updated",
       "prevVersion": "207 / 200 / —",
-      "at": "2026-12-04T11:41:29.718Z"
-    },
-    {
-      "title": "斗罗大陆Ⅱ：绝世唐门",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/602b7c35bcb8"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/12hDErCHYPE-G02-9p2W0Tg?pwd=51s4"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
       "at": "2026-12-04T11:41:29.718Z"
     },
     {
@@ -1176,51 +1294,6 @@
       ],
       "change": "updated",
       "prevVersion": "全6集",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "冬季동절기 2026",
-      "version": "更新2集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/2e85f4f1ff23",
-        "https://https://pan.quark.cn/s/2e85f4f1ff23"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1baU9XaJtnrylRzP4QbTgNw?pwd=6666",
-        "https://https://pan.baidu.com/s/1baU9XaJtnrylRzP4QbTgNw?pwd=6666"
-      ],
-      "change": "updated",
-      "prevVersion": "更新2集",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "花样年华 2000 附 电影配乐SACD",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/a7ed03f876b0",
-        "https://https://pan.quark.cn/s/a7ed03f876b0"
-      ],
-      "baidu": [],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "恋爱兄妹2 2026 2期",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/1c9efba8cd53",
-        "https://https://pan.quark.cn/s/1c9efba8cd53"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/13IpH8xYTyTmB3Wrl9gh-dw?pwd=6666",
-        "https://https://pan.baidu.com/s/13IpH8xYTyTmB3Wrl9gh-dw?pwd=6666"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
       "at": "2026-12-03T13:16:07.429Z"
     },
     {
