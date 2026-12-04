@@ -16,6 +16,15 @@ const PROVIDER_FIELD = { 夸克网盘: "quark", 百度网盘: "baidu", 阿里云
 const rowKey = (r) => `${r.title}|${r.quark || ""}|${r.baidu || ""}|${r.aliyun || ""}`;
 const blankLinks = () => ({ quark: "", baidu: "", aliyun: "" });
 
+// 聚合站里的 publishedAt 是 UTC ISO 串，直接 slice(0,10) 会把凌晨发的帖显示成前一天，
+// 这里统一换算成北京时间再取日期。
+function cstDate(value) {
+  const text = String(value || "");
+  const t = Date.parse(text);
+  if (!Number.isFinite(t)) return text.slice(0, 10) || "—";
+  return new Date(t + 8 * 60 * 60 * 1000).toISOString().slice(0, 10);
+}
+
 function pickVersion(text) {
   const match = String(text).match(/[更全]\s*[至新]?\s*\d+\s*集/) || String(text).match(/更新\s*\d+\s*集/);
   return match ? match[0].replace(/\s+/g, "") : "—";
@@ -121,6 +130,9 @@ function seriesKey(title) {
     .replace(/(1080p|720p|2160p|4k|8k|hdr|dv|nf|web|sdr|uhd|hq|imax|中字|中英|双语|字幕|内封|简繁|简中|官中|国语|粤语|臻彩|高码率|高码|纯净收藏版)/gi, "")
     .replace(/[^\p{L}\p{N}]/gu, "")
     .toLowerCase();
+  // 「傲慢与偏见 prideandprejudice」这种中文名后挂英文副标题的，归并时只看中文部分
+  const hanPrefix = key.match(/^\p{Script=Han}[\p{Script=Han}\p{N}]*/u);
+  if (hanPrefix && hanPrefix[0].length >= 2 && hanPrefix[0].length < key.length) key = hanPrefix[0];
   key = key.replace(/季$/g, "");
   // 「沧元图3」「牧神记 年番2」这类季数尾巴并到主名下，同一部剧只留一张卡
   key = key.replace(/(?<=\p{Script=Han})\d+$/gu, "");
@@ -202,11 +214,20 @@ try {
 
 const rows = [];
 const seen = new Set();
+const indexByKey = new Map();
+// 同一部剧同一组链接，之前同步过就会保留旧行；旧行的 updated 是上次抓到的日期，
+// 如果这次拿到更新的日期要顶上去，否则会一直卡在第一次收录的那天。
 const push = (row) => {
   const key = rowKey(row);
-  if (seen.has(key)) return;
+  const prev = indexByKey.get(key);
+  if (prev) {
+    if (String(row.updated || "") > String(prev.updated || "")) prev.updated = row.updated;
+    return false;
+  }
+  indexByKey.set(key, row);
   seen.add(key);
   rows.push(row);
+  return true;
 };
 
 // 只收影视/剧集类；课程、付费文章、资料包一律进不来
@@ -228,10 +249,7 @@ for (const row of existingRows()) {
   if (/^\d{3,4}\s*(短剧|影视|电影|剧集|资源)/.test(title)) continue;
   // 「11.21 国剧 A、B、C」「11月21日短剧日更」这类多剧清单帖，一条顶十几部，会把列表刷成流水账
   if (/^\d{1,2}\.\d{1,2}\s*[^、]*、/.test(title) || /短剧日更/.test(title) || /^\d+(\s+\d+)+$/.test(title)) continue;
-  const key = rowKey(row);
-  if (seen.has(key)) continue;
-  seen.add(key);
-  rows.push({ ...row, title });
+  push({ ...row, title });
 }
 
 let added = 0;
@@ -288,17 +306,15 @@ for (const item of netdisk) {
     continue;
   }
   const category = `网盘资源 · ${type}`;
-  const updated = String(item.publishedAt || "").slice(0, 10) || "—";
+  const updated = cstDate(item.publishedAt) || "—";
 
   for (const share of providers) {
     const field = PROVIDER_FIELD[share.provider];
     const row = { title, version, category, updated, ...blankLinks() };
     row[field] = share.url;
-    const key = rowKey(row);
-    if (seen.has(key)) continue;
-    seen.add(key);
-    rows.push(row);
-    added++;
+    const existed = indexByKey.has(rowKey(row));
+    push(row);
+    if (!existed) added++;
   }
 }
 
