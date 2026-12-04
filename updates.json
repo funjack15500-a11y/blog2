@@ -1,13 +1,244 @@
 {
-  "generatedAt": "2026-12-04T12:59:34.228Z",
+  "generatedAt": "2026-12-04T13:15:45.421Z",
   "windowDays": 7,
   "site": "https://resourceai.de5.net/",
   "total": 1073,
-  "changed": 266,
-  "added": 64,
-  "updated": 55,
-  "removed": 147,
+  "changed": 272,
+  "added": 65,
+  "updated": 54,
+  "removed": 153,
   "items": [
+    {
+      "title": "沧元图",
+      "version": "66 / —",
+      "category": "已完结（电影 | 电视剧 | 动漫 | 综艺） / 网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/374e50023061",
+        "https://pan.quark.cn/s/23a550986660"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/share/init?surl=X5SbCtDjJXgiQnhfopkq0Q&pwd=8888"
+      ],
+      "change": "updated",
+      "prevVersion": "66 / —",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "凡人修仙传",
+      "version": "176 / 171 / 172 / 更至202集 / — / 更新202集",
+      "category": "热门影视（动漫 | 电视剧 | 综艺 | 电影 | 纪录片）| 已完结 / 国漫（周一到周日） / 网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/e1548fa0adde",
+        "https://pan.quark.cn/s/fed243db97cc",
+        "https://pan.quark.cn/s/2340db390845",
+        "https://pan.quark.cn/s/3f81999b29a3",
+        "https://pan.quark.cn/s/6b40127c535e",
+        "https://pan.quark.cn/s/89b6097c4f29",
+        "https://pan.quark.cn/s/894145d3118c",
+        "https://pan.quark.cn/s/17ff589e8dc3",
+        "https://pan.quark.cn/s/3c9d2fb57ef5",
+        "https://https://pan.quark.cn/s/2340db390845"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1kIvYFhpkd5xktbSt7wQ5hg?pwd=c9jp",
+        "https://pan.baidu.com/s/1J-YEUg2U_tXJBZ7TSl_YWw?pwd=8888",
+        "https://pan.baidu.com/s/147QSGBql1eLid0IusSAxTg?pwd=fh38",
+        "https://pan.baidu.com/s/13qfQoJj8-LFrhhju7cMrOg?pwd=6666",
+        "https://pan.baidu.com/s/1WMMy4KHQbXQhqMOpcz5JFQ?pwd=8888",
+        "https://https://pan.baidu.com/s/1kIvYFhpkd5xktbSt7wQ5hg?pwd=c9jp"
+      ],
+      "change": "updated",
+      "prevVersion": "176 / 171 / 172 / 更至202集 / — / 更新202集",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "斗罗大陆2绝世唐门",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/e8d41f3b91b7",
+        "https://pan.quark.cn/s/746059178ec2",
+        "https://https://pan.quark.cn/s/e8d41f3b91b7"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1xnGkUOzk5_KuWndV4xg2_w?pwd=q4jb",
+        "https://pan.baidu.com/s/13x9M1n1UfEW2eEtQt_iMGA?pwd=8888",
+        "https://https://pan.baidu.com/s/1xnGkUOzk5_KuWndV4xg2_w?pwd=q4jb"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "泰森·富里：重量级拳王 2026 DV",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/2ffb0f8e2844"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/15YuKGv89xdhYw7wnIfTZ6w?pwd=6666"
+      ],
+      "change": "removed",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "重返心动圣诞 2026 DV",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/24c01de91322"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1_A2m7z0wo_Sp8SebHWCLQA?pwd=6666"
+      ],
+      "change": "removed",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "迪士尼探险号：驶向新程 2026 Disney+ DV",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/4cc5d5f32124"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1oqbilV2Ftixi2MFpJ9-29Q?pwd=6666"
+      ],
+      "change": "removed",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "逝去的孩子 2026 DV",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/46f317ba01b1"
+      ],
+      "baidu": [
+        "https://https://pan.baidu.com/s/1cfTa63tjPoPNeHoVrPCu8A?pwd=6666"
+      ],
+      "change": "removed",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "玩具总动员5 UHD原盘 DV",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/860d24fd74c8"
+      ],
+      "baidu": [
+        "https://https://pan.baidu.com/s/1ywOb_8BxGN2wBsZ7lAoyFw?pwd=iqbq"
+      ],
+      "change": "removed",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "斗罗大陆Ⅱ绝世唐门 年番4 2026 WEB-4K",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/e8d41f3b91b7",
+        "https://https://pan.quark.cn/s/e8d41f3b91b7"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1xnGkUOzk5_KuWndV4xg2_w?pwd=q4jb",
+        "https://https://pan.baidu.com/s/1xnGkUOzk5_KuWndV4xg2_w?pwd=q4jb"
+      ],
+      "change": "removed",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "看理想：电影与身份政治",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/dd127754db2b"
+      ],
+      "baidu": [],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "泰森·富里：重量级拳王 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/2ffb0f8e2844"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/15YuKGv89xdhYw7wnIfTZ6w?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "此刻的生活 2026 中 收藏",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/4511570263fc"
+      ],
+      "baidu": [
+        "https://https://pan.baidu.com/s/1cIkHmxbUyZQM0E0mKNZk-Q?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "重返心动圣诞 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/24c01de91322"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1_A2m7z0wo_Sp8SebHWCLQA?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "迪士尼探险号：驶向新程 2026 Disney+",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/4cc5d5f32124"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1oqbilV2Ftixi2MFpJ9-29Q?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "逝去的孩子 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/46f317ba01b1"
+      ],
+      "baidu": [
+        "https://https://pan.baidu.com/s/1cfTa63tjPoPNeHoVrPCu8A?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
+    {
+      "title": "玩具总动员5 UHD原盘",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/860d24fd74c8"
+      ],
+      "baidu": [
+        "https://https://pan.baidu.com/s/1ywOb_8BxGN2wBsZ7lAoyFw?pwd=iqbq"
+      ],
+      "change": "added",
+      "at": "2026-12-04T13:15:45.421Z"
+    },
     {
       "title": "愚者之夜 NF.1080p",
       "version": "—",
@@ -75,20 +306,6 @@
         "https://pan.baidu.com/s/1hDcf5IMiQ_7eqf3pztVG-Q?pwd=2rt5"
       ],
       "change": "removed",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
-      "title": "沧元图",
-      "version": "66 / —",
-      "category": "已完结（电影 | 电视剧 | 动漫 | 综艺） / 网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/374e50023061"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/share/init?surl=X5SbCtDjJXgiQnhfopkq0Q&pwd=8888"
-      ],
-      "change": "updated",
-      "prevVersion": "66 / — / 更至105集 / 更新105集",
       "at": "2026-12-04T12:59:34.228Z"
     },
     {
@@ -259,36 +476,6 @@
       "at": "2026-12-04T12:59:34.228Z"
     },
     {
-      "title": "凡人修仙传",
-      "version": "176 / 171 / 172 / 更至202集 / — / 更新202集",
-      "category": "热门影视（动漫 | 电视剧 | 综艺 | 电影 | 纪录片）| 已完结 / 国漫（周一到周日） / 网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/e1548fa0adde",
-        "https://pan.quark.cn/s/fed243db97cc",
-        "https://pan.quark.cn/s/2340db390845",
-        "https://pan.quark.cn/s/3f81999b29a3",
-        "https://pan.quark.cn/s/6b40127c535e",
-        "https://pan.quark.cn/s/89b6097c4f29",
-        "https://pan.quark.cn/s/894145d3118c",
-        "https://pan.quark.cn/s/17ff589e8dc3",
-        "https://pan.quark.cn/s/3c9d2fb57ef5",
-        "https://https://pan.quark.cn/s/2340db390845",
-        "https://https://pan.quark.cn/s/3a491a934e7d"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1kIvYFhpkd5xktbSt7wQ5hg?pwd=c9jp",
-        "https://pan.baidu.com/s/1J-YEUg2U_tXJBZ7TSl_YWw?pwd=8888",
-        "https://pan.baidu.com/s/147QSGBql1eLid0IusSAxTg?pwd=fh38",
-        "https://pan.baidu.com/s/13qfQoJj8-LFrhhju7cMrOg?pwd=6666",
-        "https://pan.baidu.com/s/1WMMy4KHQbXQhqMOpcz5JFQ?pwd=8888",
-        "https://https://pan.baidu.com/s/1kIvYFhpkd5xktbSt7wQ5hg?pwd=c9jp",
-        "https://https://pan.baidu.com/s/1dfj2mNx-Q79TkqgQc4vxTw?pwd=nxrd"
-      ],
-      "change": "updated",
-      "prevVersion": "176 / 171 / 172 / 更至202集 / — / 更新202集",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
       "title": "光阴之外",
       "version": "5 / 更至50集 / —",
       "category": "国漫（周一到周日） / 网盘资源 · 影视",
@@ -334,20 +521,6 @@
       "quark": [],
       "baidu": [
         "https://pan.baidu.com/s/16QggcaKQlgGrD_1jErg7gQ?pwd=a9u2"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
-      "title": "斗罗大陆2绝世唐门",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/746059178ec2"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/13x9M1n1UfEW2eEtQt_iMGA?pwd=8888"
       ],
       "change": "updated",
       "prevVersion": "—",
@@ -446,19 +619,6 @@
       "at": "2026-12-04T12:59:34.228Z"
     },
     {
-      "title": "泰森·富里：重量级拳王 2026 DV",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/2ffb0f8e2844"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/15YuKGv89xdhYw7wnIfTZ6w?pwd=6666"
-      ],
-      "change": "added",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
       "title": "此刻的生活 2026 中 收藏 完结",
       "version": "—",
       "category": "网盘资源 · 影视",
@@ -534,19 +694,6 @@
       "baidu": [
         "https://pan.baidu.com/s/1a82Z5MemAD35tmDFgqWSog?pwd=8888",
         "https://pan.baidu.com/s/11hjHOaDOs252c-ZUeRlc7A?pwd=6666"
-      ],
-      "change": "added",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
-      "title": "重返心动圣诞 2026 DV",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/24c01de91322"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1_A2m7z0wo_Sp8SebHWCLQA?pwd=6666"
       ],
       "change": "added",
       "at": "2026-12-04T12:59:34.228Z"
@@ -632,19 +779,6 @@
       "at": "2026-12-04T12:59:34.228Z"
     },
     {
-      "title": "迪士尼探险号：驶向新程 2026 Disney+ DV",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/4cc5d5f32124"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1oqbilV2Ftixi2MFpJ9-29Q?pwd=6666"
-      ],
-      "change": "added",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
       "title": "反诈对决 2026 中",
       "version": "—",
       "category": "网盘资源 · 影视",
@@ -707,32 +841,6 @@
       ],
       "baidu": [
         "https://https://pan.baidu.com/s/1wwm9G9meta8hxk-ESdCpOQ?pwd=gts9"
-      ],
-      "change": "added",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
-      "title": "逝去的孩子 2026 DV",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://https://pan.quark.cn/s/46f317ba01b1"
-      ],
-      "baidu": [
-        "https://https://pan.baidu.com/s/1cfTa63tjPoPNeHoVrPCu8A?pwd=6666"
-      ],
-      "change": "added",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
-      "title": "玩具总动员5 UHD原盘 DV",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://https://pan.quark.cn/s/860d24fd74c8"
-      ],
-      "baidu": [
-        "https://https://pan.baidu.com/s/1ywOb_8BxGN2wBsZ7lAoyFw?pwd=iqbq"
       ],
       "change": "added",
       "at": "2026-12-04T12:59:34.228Z"
@@ -1392,22 +1500,6 @@
       "at": "2026-12-03T13:16:07.429Z"
     },
     {
-      "title": "斗罗大陆Ⅱ绝世唐门 年番4 2026 WEB-4K",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/e8d41f3b91b7",
-        "https://https://pan.quark.cn/s/e8d41f3b91b7"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1xnGkUOzk5_KuWndV4xg2_w?pwd=q4jb",
-        "https://https://pan.baidu.com/s/1xnGkUOzk5_KuWndV4xg2_w?pwd=q4jb"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
       "title": "牧神记",
       "version": "66 / 59 / 更至111集 / 更111集 / —",
       "category": "国漫（周一到周日） / 网盘资源 · 影视",
@@ -1682,19 +1774,6 @@
       "quark": [
         "https://pan.quark.cn/s/9c7d11139503",
         "https://https://pan.quark.cn/s/9c7d11139503"
-      ],
-      "baidu": [],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "看理想：电影与身份政治",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/dd127754db2b",
-        "https://https://pan.quark.cn/s/dd127754db2b"
       ],
       "baidu": [],
       "change": "updated",
