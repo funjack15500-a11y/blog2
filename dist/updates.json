@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T11:42:10.219Z",
+  "generatedAt": "2026-12-04T12:01:24.036Z",
   "windowDays": 7,
   "site": "https://resourceai.de5.net/",
-  "total": 1073,
+  "total": 1070,
   "changed": 233,
-  "added": 40,
+  "added": 38,
   "updated": 73,
-  "removed": 120,
+  "removed": 122,
   "items": [
     {
       "title": "七龙珠超：比鲁斯 2026 更 CR",
@@ -18,8 +18,8 @@
       "baidu": [
         "https://pan.baidu.com/s/1nV0Z_RuAhUiW_dmbkaTAKg?pwd=6666"
       ],
-      "change": "added",
-      "at": "2026-12-04T11:42:10.219Z"
+      "change": "removed",
+      "at": "2026-12-04T12:01:24.036Z"
     },
     {
       "title": "推荐 万妖图录传 第十五季",
@@ -32,8 +32,8 @@
       "baidu": [
         "https://https://pan.baidu.com/s/1Q075mOqYKPJqTif0_jurLg?pwd=6666"
       ],
-      "change": "added",
-      "at": "2026-12-04T11:42:10.219Z"
+      "change": "removed",
+      "at": "2026-12-04T12:01:24.036Z"
     },
     {
       "title": "大主宰",
@@ -43,14 +43,16 @@
         "https://pan.quark.cn/s/019005e7fbbd",
         "https://pan.quark.cn/s/ec064fcc48ca",
         "https://pan.quark.cn/s/ab6b5ed38f98",
-        "https://pan.quark.cn/s/560e8c98803e"
+        "https://pan.quark.cn/s/560e8c98803e",
+        "https://https://pan.quark.cn/s/019005e7fbbd"
       ],
       "baidu": [
-        "https://pan.baidu.com/s/1hDcf5IMiQ_7eqf3pztVG-Q?pwd=2rt5"
+        "https://pan.baidu.com/s/1hDcf5IMiQ_7eqf3pztVG-Q?pwd=2rt5",
+        "https://https://pan.baidu.com/s/1hDcf5IMiQ_7eqf3pztVG-Q?pwd=2rt5"
       ],
       "change": "updated",
       "prevVersion": "更至49集 / —",
-      "at": "2026-12-04T11:42:10.219Z"
+      "at": "2026-12-04T12:01:24.036Z"
     },
     {
       "title": "斗罗大陆",
