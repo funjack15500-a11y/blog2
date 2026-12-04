@@ -1,13 +1,85 @@
 {
-  "generatedAt": "2026-12-04T11:41:29.718Z",
+  "generatedAt": "2026-12-04T11:42:10.219Z",
   "windowDays": 7,
   "site": "https://resourceai.de5.net/",
   "total": 1073,
   "changed": 233,
-  "added": 38,
+  "added": 40,
   "updated": 73,
-  "removed": 122,
+  "removed": 120,
   "items": [
+    {
+      "title": "七龙珠超：比鲁斯 2026 更 CR",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/5c4e769329a3"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1nV0Z_RuAhUiW_dmbkaTAKg?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-04T11:42:10.219Z"
+    },
+    {
+      "title": "推荐 万妖图录传 第十五季",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/6131af71352d",
+        "https://https://pan.quark.cn/s/449f4d5ddd3e"
+      ],
+      "baidu": [
+        "https://https://pan.baidu.com/s/1Q075mOqYKPJqTif0_jurLg?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-04T11:42:10.219Z"
+    },
+    {
+      "title": "大主宰",
+      "version": "更至49集 / —",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/019005e7fbbd",
+        "https://pan.quark.cn/s/ec064fcc48ca",
+        "https://pan.quark.cn/s/ab6b5ed38f98",
+        "https://pan.quark.cn/s/560e8c98803e"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1hDcf5IMiQ_7eqf3pztVG-Q?pwd=2rt5"
+      ],
+      "change": "updated",
+      "prevVersion": "更至49集 / —",
+      "at": "2026-12-04T11:42:10.219Z"
+    },
+    {
+      "title": "斗罗大陆",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/d771c806f994"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1c3CJispBKFlzQBrPYYdmmA?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-04T11:42:10.219Z"
+    },
+    {
+      "title": "斗罗大陆2 绝世唐门",
+      "version": "更181集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/00a89f7b0a06"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1zVhPW65rTpjaXPaSbUl72Q?pwd=8888"
+      ],
+      "change": "updated",
+      "prevVersion": "更181集",
+      "at": "2026-12-04T11:42:10.219Z"
+    },
     {
       "title": "灵境行者 2026",
       "version": "更新15集 / 更至15集",
@@ -31,19 +103,6 @@
       "at": "2026-12-04T11:41:29.718Z"
     },
     {
-      "title": "七龙珠超：比鲁斯 2026 更 CR",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/5c4e769329a3"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1nV0Z_RuAhUiW_dmbkaTAKg?pwd=6666"
-      ],
-      "change": "removed",
-      "at": "2026-12-04T11:41:29.718Z"
-    },
-    {
       "title": "遮天，一念永恒 2026",
       "version": "更新22集",
       "category": "网盘资源 · 影视",
@@ -57,20 +116,6 @@
       ],
       "change": "updated",
       "prevVersion": "更新22集",
-      "at": "2026-12-04T11:41:29.718Z"
-    },
-    {
-      "title": "推荐 万妖图录传 第十五季",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://https://pan.quark.cn/s/6131af71352d",
-        "https://https://pan.quark.cn/s/449f4d5ddd3e"
-      ],
-      "baidu": [
-        "https://https://pan.baidu.com/s/1Q075mOqYKPJqTif0_jurLg?pwd=6666"
-      ],
-      "change": "removed",
       "at": "2026-12-04T11:41:29.718Z"
     },
     {
@@ -154,25 +199,6 @@
       "at": "2026-12-04T11:41:29.718Z"
     },
     {
-      "title": "大主宰",
-      "version": "更至49集 / —",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/019005e7fbbd",
-        "https://pan.quark.cn/s/ec064fcc48ca",
-        "https://pan.quark.cn/s/ab6b5ed38f98",
-        "https://pan.quark.cn/s/560e8c98803e",
-        "https://https://pan.quark.cn/s/019005e7fbbd"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1hDcf5IMiQ_7eqf3pztVG-Q?pwd=2rt5",
-        "https://https://pan.baidu.com/s/1hDcf5IMiQ_7eqf3pztVG-Q?pwd=2rt5"
-      ],
-      "change": "updated",
-      "prevVersion": "更至49集 / —",
-      "at": "2026-12-04T11:41:29.718Z"
-    },
-    {
       "title": "遮天",
       "version": "145 / 138 / — / 更192集",
       "category": "国漫（周一到周日） / 网盘资源 · 影视",
@@ -245,21 +271,6 @@
       ],
       "change": "updated",
       "prevVersion": "全16集 / —",
-      "at": "2026-12-04T11:41:29.718Z"
-    },
-    {
-      "title": "斗罗大陆",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/d771c806f994",
-        "https://https://pan.quark.cn/s/d771c806f994"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1c3CJispBKFlzQBrPYYdmmA?pwd=6666"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
       "at": "2026-12-04T11:41:29.718Z"
     },
     {
@@ -663,22 +674,6 @@
       ],
       "change": "updated",
       "prevVersion": "更至22集 / —",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "斗罗大陆2 绝世唐门",
-      "version": "更181集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/00a89f7b0a06",
-        "https://https://pan.quark.cn/s/00a89f7b0a06"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1zVhPW65rTpjaXPaSbUl72Q?pwd=8888",
-        "https://https://pan.baidu.com/s/1zVhPW65rTpjaXPaSbUl72Q?pwd=8888"
-      ],
-      "change": "updated",
-      "prevVersion": "更181集",
       "at": "2026-12-03T13:16:07.429Z"
     },
     {
