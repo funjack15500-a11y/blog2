@@ -114,6 +114,23 @@ try {
     }
 }
 
+# 3.5 兜底通道偶发限流会导致 Linux.do 两个源整轮失败，隔一分钟再补刷一次
+try {
+    $stateRaw = (Invoke-WebRequest -Uri "http://127.0.0.1:3000/api/state" -UseBasicParsing -TimeoutSec 20).Content
+    $okNow = [int]([regex]::Match($stateRaw, '"okSources":(\d+)')).Groups[1].Value
+    $totalNow = [int]([regex]::Match($stateRaw, '"totalSources":(\d+)')).Groups[1].Value
+    if ($okNow -lt $totalNow) {
+        Log "本轮仅 $okNow/$totalNow 个源成功，60 秒后补刷一次"
+        Start-Sleep -Seconds 60
+        $retry = Invoke-RestMethod -Uri "http://127.0.0.1:3000/api/refresh" -Method Post -TimeoutSec 600
+        Log "补刷完成：round=$($retry.round) ok=$($retry.okSources)/$($retry.totalSources) active=$($retry.activeCount)"
+        $failed2 = @($retry.sources | Where-Object { $_.status -ne "ok" } | ForEach-Object { "$($_.label)($($_.error))" })
+        if ($failed2.Count -gt 0) { Log ("补刷后仍失败：" + ($failed2 -join "；")) }
+    }
+} catch {
+    Log "补刷跳过：$($_.Exception.Message)"
+}
+
 # 4. 补解析帖内网盘链接（刷新只解析最近 30 条）
 try {
     $out = & $NODE (Join-Path $AGG "tools\enrich-loop.mjs") 2>&1

@@ -300,6 +300,11 @@ for (const item of netdisk) {
     filmIds.size > 0 && /(?:t\/topic\/|t\/)(\d+)/.test(String(item.link || '')) &&
     filmIds.has(((String(item.link || '').match(/(?:t\/topic\/|t\/)(\d+)/) || [])[1] || ''));
   if ((tagFilm || idFilm) && type === "其他") type = "影视";
+  // 「泰森·富里：重量级拳王（2026）NF 4K DV&HDR 内封官中」这类发布向命名，标题里没有剧/集，
+  // 但整套压制标签只在影视资源里出现；课程/书单帖即使写了 4K 也会带课件、教程这类词，排除掉。
+  const releaseTag = /(内封|官中|简繁|中英双字|中字|DV&?HDR|HDR|REMUX|Blu-?Ray|WEB-?DL|AMZN|NF\s*4K|4K)/i.test(String(item.title || ""));
+  const courseTag = /(教程|课程|训练营|讲义|课件|资料包|电子书|书单|PDF|论文|答辩|源码|安装包|全\d+册|全集\d+卷)/.test(String(item.title || ""));
+  if (type === "其他" && releaseTag && !courseTag) type = "影视";
   if (!KEEP_TYPES.has(type)) {
     skipped.非影视++;
     if (process.env.SYNC_DEBUG) skippedList.push(`[${type}] ${item.title}`);
