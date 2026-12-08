@@ -1,13 +1,738 @@
 {
-  "generatedAt": "2026-12-07T12:00:46.162Z",
+  "generatedAt": "2026-12-08T11:47:45.942Z",
   "windowDays": 7,
   "site": "https://resourceai.de5.net/",
   "total": 1073,
-  "changed": 278,
-  "added": 73,
-  "updated": 43,
-  "removed": 162,
+  "changed": 265,
+  "added": 84,
+  "updated": 44,
+  "removed": 137,
   "items": [
+    {
+      "title": "玩具总动员5 UHD原盘",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/860d24fd74c8"
+      ],
+      "baidu": [],
+      "change": "removed",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "谎言",
+      "version": "全12集 / 更至10集 / —",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/6d5fd725b28f",
+        "https://pan.quark.cn/s/13243db0b454"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1DOOiizhCyZzmqNhd3kZqNA?pwd=91sf",
+        "https://pan.baidu.com/share/init?surl=DOOiizhCyZzmqNhd3kZqNA&pwd=91sf",
+        "https://pan.baidu.com/s/1qtbPFyEuRqv0kmvcz7JWxQ?pwd=9njq",
+        "https://pan.baidu.com/s/1BJgnHh0zDLySVgvlnEGrew?pwd=3yvg"
+      ],
+      "change": "updated",
+      "prevVersion": "全12集 / 更至10集 / —",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "泥面人",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/a52b0c604243"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1mj1LOzvzMkuSlyFGsNtHxA?pwd=xc27",
+        "https://pan.baidu.com/s/1GdkpIX9Jy7Gisj-wYhxcpg?pwd=db34",
+        "https://pan.baidu.com/share/init?surl=GdkpIX9Jy7Gisj-wYhxcpg&pwd=db34"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "七龙珠超：比鲁斯 2026 更 CR",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/5c4e769329a3"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1nV0Z_RuAhUiW_dmbkaTAKg?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "一斩苍穹 2026",
+      "version": "更21集 / — / 更至21集 / 更至20集 / 更20集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/158d72b0a26a",
+        "https://pan.quark.cn/s/1b9b4b5baf85",
+        "https://pan.quark.cn/s/1de31145879c",
+        "https://pan.quark.cn/s/d945d8431898",
+        "https://pan.quark.cn/s/73cffec892f7",
+        "https://pan.quark.cn/s/32aa679709d5",
+        "https://pan.quark.cn/s/b8de1bdd240a",
+        "https://https://pan.quark.cn/s/158d72b0a26a",
+        "https://https://pan.quark.cn/s/1b9b4b5baf85"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1VZ233IjoklH3s2lpUTXMuQ?pwd=030s",
+        "https://pan.baidu.com/s/1MKKxpvH3FYnN2oOejsOTIg?pwd=q7xm",
+        "https://pan.baidu.com/s/1or_Qm5p7mjBwvz4NrOy8pQ?pwd=8888",
+        "https://pan.baidu.com/s/1Mcd4it8pRpGcD9zOLfLsEA?pwd=3f3e",
+        "https://pan.baidu.com/share/init?surl=Mcd4it8pRpGcD9zOLfLsEA&pwd=3f3e",
+        "https://pan.baidu.com/share/init?surl=or_Qm5p7mjBwvz4NrOy8pQ&pwd=8888",
+        "https://pan.baidu.com/s/1VuJ1wofpiDoClCqd_DXMrA?pwd=11uj",
+        "https://pan.baidu.com/s/1q1XnP9-VP10If6IJit2UQQ?pwd=6666",
+        "https://https://pan.baidu.com/s/1VZ233IjoklH3s2lpUTXMuQ?pwd=030s",
+        "https://https://pan.baidu.com/s/1MKKxpvH3FYnN2oOejsOTIg?pwd=q7xm"
+      ],
+      "change": "updated",
+      "prevVersion": "更21集 / 更至20集 / 更20集 / —",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "牧神记",
+      "version": "66 / 59 / — / 更至112集 / 更至111集 / 更111集",
+      "category": "国漫（周一到周日） / 网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/b53acd773be1",
+        "https://pan.quark.cn/s/66c6ad8269cb",
+        "https://pan.quark.cn/s/0d0a39de6c8e",
+        "https://pan.quark.cn/s/40b749a8bf05",
+        "https://pan.quark.cn/s/d2d46136ffa2",
+        "https://pan.quark.cn/s/7ff432cb0745"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/share/init?surl=B35QF0L3hedwCNKrNUsxuA&pwd=8888",
+        "https://pan.baidu.com/s/1cyQqj_WewCidA2KJG2PUJw?pwd=fdb7",
+        "https://pan.baidu.com/share/init?surl=cyQqj_WewCidA2KJG2PUJw&pwd=fdb7",
+        "https://pan.baidu.com/s/1UaKm8HUdsXApwtk6e3XAjA?pwd=4iiu",
+        "https://pan.baidu.com/s/1H8e_nqruCu96qE_XbFu1XQ?pwd=oioi",
+        "https://pan.baidu.com/s/1x_NA84qMtq5_DW5E6-BRwA?pwd=6666",
+        "https://pan.baidu.com/s/1r0Gqkp3idedm6xOxPaP2SQ?pwd=ha53"
+      ],
+      "change": "updated",
+      "prevVersion": "66 / 59 / — / 更至111集 / 更111集",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "仙逆",
+      "version": "124 / 117 / 更至170集 / — / 更至169集",
+      "category": "国漫（周一到周日） / 网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/45b6e7074e57",
+        "https://pan.quark.cn/s/a5f74eb2badc",
+        "https://pan.quark.cn/s/9d6a1f71446c",
+        "https://pan.quark.cn/s/cd4e601c7719",
+        "https://pan.quark.cn/s/800be55cb46c",
+        "https://pan.quark.cn/s/3f03c2b0eb8d",
+        "https://pan.quark.cn/s/c86a42a0fb34",
+        "https://pan.quark.cn/s/a1afe61f0da8",
+        "https://pan.quark.cn/s/d68c708c8798",
+        "https://pan.quark.cn/s/e066dfc2e004",
+        "https://pan.quark.cn/s/15983e15e8bd",
+        "https://pan.quark.cn/s/0885c05fd775"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1hLBkW-rsX9X2dQtB8ip3-Q?pwd=6mn9",
+        "https://pan.baidu.com/share/init?surl=hLBkW-rsX9X2dQtB8ip3-Q&pwd=6mn9",
+        "https://pan.baidu.com/s/1ciUHWi1kk6RAvFG_uCcSqg?pwd=8888",
+        "https://pan.baidu.com/share/init?surl=ciUHWi1kk6RAvFG_uCcSqg&pwd=8888",
+        "https://pan.baidu.com/share/init?surl=36FIaBAUwlGgemFIzbDmbw&pwd=b3m7",
+        "https://pan.baidu.com/s/1lDnQyeuuOpCa-6dtVIEI1w?pwd=6666",
+        "https://pan.baidu.com/s/1NvgHSAOIPyp8qWpDk3dNNg?pwd=k59d",
+        "https://pan.baidu.com/s/17fWrBpuwwpIC_Tf_SWO9YQ?pwd=8888",
+        "https://pan.baidu.com/share/init?surl=7fWrBpuwwpIC_Tf_SWO9YQ&pwd=8888",
+        "https://pan.baidu.com/s/1GFjuDjpnvgd_wE2QfmJ_NA?pwd=2zhb",
+        "https://pan.baidu.com/s/1Z2sJIQZbW-DiZLHGUB6tUw?pwd=8888"
+      ],
+      "change": "updated",
+      "prevVersion": "124 / 117 / 更至170集 / — / 更至169集",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "黑球 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/6b09cb85b2e8",
+        "https://pan.quark.cn/s/edf412cc043b",
+        "https://pan.quark.cn/s/e6729c7d64c9"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1Kdy6roLamaFUplkoKleI3g?pwd=8888",
+        "https://pan.baidu.com/share/init?surl=Kdy6roLamaFUplkoKleI3g&pwd=8888",
+        "https://pan.baidu.com/s/1mA6svbXAd2hDpaFQOHkZ_Q?pwd=6666",
+        "https://pan.baidu.com/s/1XbTmFJd8pBG_u3EIWuT0dg?pwd=vc29"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "火旺 2026",
+      "version": "更至3集 / 更03集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/11e376bba557",
+        "https://pan.quark.cn/s/3bf9bbec0cb7"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1_swemwSNokT7XCGDoHpK5g?pwd=mi9r",
+        "https://pan.baidu.com/share/init?surl=_swemwSNokT7XCGDoHpK5g&pwd=mi9r",
+        "https://pan.baidu.com/s/1NZcJTmVM1s66t0DhwdbR5w?pwd=ghpy",
+        "https://pan.baidu.com/share/init?surl=NZcJTmVM1s66t0DhwdbR5w&pwd=ghpy"
+      ],
+      "change": "updated",
+      "prevVersion": "更至3集",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "逝去的孩子 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/46f317ba01b1"
+      ],
+      "baidu": [
+        "https://https://pan.baidu.com/s/1cfTa63tjPoPNeHoVrPCu8A?pwd=6666"
+      ],
+      "change": "removed",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "愚者之夜 NF.1080p",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/b731afd48588"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1Kb17p0le8L1VOh9R3qzghQ?pwd=774t"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "峡湾 Fjord 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/48312eaba675"
+      ],
+      "baidu": [
+        "https://https://pan.baidu.com/s/17WKIF-OPhpE52YPHnVkyWg?pwd=b162"
+      ],
+      "change": "removed",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "街头霸王 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/f91e2113c8e6"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1E9k2E8MwGrOf88cYZnZNTQ?pwd=4a3y"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "死神恋人 2026 中",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/36396d5c07b3"
+      ],
+      "baidu": [
+        "https://https://pan.baidu.com/s/1kasuG3jBqTQDkj-D6Qs0vQ?pwd=6666"
+      ],
+      "change": "removed",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "社交清算",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/8db2796d5b1f"
+      ],
+      "baidu": [
+        "https://https://pan.baidu.com/s/16bfBY8s1PC7liqpUUjRGBQ?pwd=gxwh"
+      ],
+      "change": "removed",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "七龙珠超：比鲁斯 2026 CR",
+      "version": "更至9集 / — / 更至8集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/4e6fba939884",
+        "https://pan.quark.cn/s/5c4e769329a3",
+        "https://pan.quark.cn/s/733187e779e6"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1AVbfgPuHnm_GWhTM7IR3JQ?pwd=9fx5",
+        "https://pan.baidu.com/share/init?surl=AVbfgPuHnm_GWhTM7IR3JQ&pwd=9fx5",
+        "https://pan.baidu.com/s/1nV0Z_RuAhUiW_dmbkaTAKg?pwd=6666",
+        "https://pan.baidu.com/s/1AuS26f8-_WrXspNM6P2LZw?pwd=uni6"
+      ],
+      "change": "updated",
+      "prevVersion": "— / 更至8集",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "吞噬星空",
+      "version": "207 / 200 / —",
+      "category": "国漫（周一到周日） / 网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/98f935611677",
+        "https://pan.quark.cn/s/1b5fc851b350",
+        "https://pan.quark.cn/s/7e45ebc5a1c3",
+        "https://pan.quark.cn/s/91ad7ed33283",
+        "https://pan.quark.cn/s/150082574726",
+        "https://pan.quark.cn/s/dd2b91ce9aef",
+        "https://pan.quark.cn/s/0c12dd03941c",
+        "https://pan.quark.cn/s/c699abb81de9",
+        "https://pan.quark.cn/s/c718c443ee0a"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1aZ0G9uQoM53S29HsSyjn5Q?pwd=6666",
+        "https://pan.baidu.com/s/1WARmRAT8fDGFdJi0nmdhJQ?pwd=3t3j",
+        "https://pan.baidu.com/share/init?surl=WARmRAT8fDGFdJi0nmdhJQ&pwd=3t3j",
+        "https://pan.baidu.com/s/1ITKEbCgyrvHKkhMKZArI1Q?pwd=8888",
+        "https://pan.baidu.com/share/init?surl=ITKEbCgyrvHKkhMKZArI1Q&pwd=8888",
+        "https://pan.baidu.com/share/init?surl=oe1eB-kdXF7GksanFQrLSA&pwd=8888",
+        "https://pan.baidu.com/s/1VFyZps6bqdvggQrj1nZGLA?pwd=8888",
+        "https://pan.baidu.com/s/1lZw1dWgQBBcYxB7aIjr4fw?pwd=6e2p",
+        "https://pan.baidu.com/s/1oe1eB-kdXF7GksanFQrLSA?pwd=8888",
+        "https://pan.baidu.com/s/1qmSVgZEgIH6EU86gRBNBCg?pwd=792j"
+      ],
+      "change": "updated",
+      "prevVersion": "207 / 200 / —",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "万妖图录传 第十五季",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/6131af71352d",
+        "https://pan.quark.cn/s/449f4d5ddd3e"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1Q075mOqYKPJqTif0_jurLg?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "无声的回响 2026",
+      "version": "全14集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/c2ec3780ced7",
+        "https://pan.quark.cn/s/c536c4f97673",
+        "https://pan.quark.cn/s/be5ad03aa7e0"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1VCIixDgwwnzE-qS8QR3QGQ?pwd=8888",
+        "https://pan.baidu.com/s/1AY7EuMi_rvvppNtNaqPhXg?pwd=6666",
+        "https://pan.baidu.com/s/18ReMsl1ckHd8at5Mmz7r8A?pwd=3eh2"
+      ],
+      "change": "updated",
+      "prevVersion": "全14集",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "扯淡电影史 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/0d3a26b7c216"
+      ],
+      "baidu": [],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "两京十五日 2026",
+      "version": "全26集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/51a7769352e3",
+        "https://pan.quark.cn/s/7473c7ba1837",
+        "https://pan.quark.cn/s/b857e7561a53"
+      ],
+      "baidu": [
+        "https://https://pan.baidu.com/s/11YBLd31ZQCcwLJvCoCrFGg?pwd=3v8p",
+        "https://pan.baidu.com/s/11YBLd31ZQCcwLJvCoCrFGg?pwd=3v8p",
+        "https://pan.baidu.com/s/1Up9n8_JaNU6HvQdLdEjMjQ?pwd=8888"
+      ],
+      "change": "updated",
+      "prevVersion": "全26集",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "武动乾坤 第七季 2026",
+      "version": "更至3集 / 更3集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/4a2fadc84f4d",
+        "https://pan.quark.cn/s/705cc73b62ec"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1S9M2PxCBzQ5kbC8JUvDv9A?pwd=y83f",
+        "https://pan.baidu.com/s/1i4zpL5bHPeEi48VITyWh_g?pwd=8888"
+      ],
+      "change": "updated",
+      "prevVersion": "更至3集 / 更3集",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "黄蜂 第四季 最终季 中",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/96c693aaaee7"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1CvnQ2WED5UzGDHKb67KtPQ?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "两京十五日 2026 超前",
+      "version": "更新26集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/3ed5456434de"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1OcGoYKsc8sOh6dFLhZo6pQ?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "更新26集",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "两京十五日 DV杜比视界",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/540c723fb233"
+      ],
+      "baidu": [],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "武动乾坤 第七季 2026 炎帝终章",
+      "version": "更3集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/979b7b195ad4",
+        "https://pan.quark.cn/s/53ae6a806be5",
+        "https://pan.quark.cn/s/aec2d2686326"
+      ],
+      "baidu": [],
+      "change": "updated",
+      "prevVersion": "更3集",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "复更 武动乾坤 第七季 2026 臻享——武祖归来！",
+      "version": "更03集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/d60568854169"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1IfETNHfPt4gRirzHfNUxWA?pwd=9s5o"
+      ],
+      "change": "updated",
+      "prevVersion": "更03集",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "蓝色星球 第三季 蓝色星球3 2026",
+      "version": "全6集 / —",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/81bba9ff40e6",
+        "https://pan.quark.cn/s/76d384178696"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1Sq9B5i1kpEORLg-oF2fUzw?pwd=6666",
+        "https://pan.baidu.com/s/1QO4fbrlR-IbOsSHMyESiCg?pwd=htvy"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "那年那兔那些事儿动漫",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/391c1ad7b4de"
+      ],
+      "baidu": [],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "伦敦只有谋杀 大楼里只有谋杀 第六季",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/fc7688e68528",
+        "https://pan.quark.cn/s/419c66b556b9"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1vaE1udk41c3GMup1XlgwwQ?pwd=8888",
+        "https://pan.baidu.com/s/1byETi6Hu2qThGesSAnUMlA?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "温特沃斯 中途之家 2026",
+      "version": "更新1集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/c776326982f1"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/18lLnvio8mdSiu23nEO0lww?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "奇喵君故事《少儿奇幻有声剧：魔法少女狐伊丝》",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/b46eed52e879"
+      ],
+      "baidu": [],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "蓝色星球 第三季 2026",
+      "version": "全6集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/31b03b7f598a"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1nWnVViCvLRpQTGf9nI0Jhg?pwd=8888",
+        "https://pan.baidu.com/share/init?surl=nWnVViCvLRpQTGf9nI0Jhg&pwd=8888"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "硬核学堂 开发内功修炼营集合+ 手写分布式IM系统",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/3642931c62ef"
+      ],
+      "baidu": [],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "荒野丛林 Wildwood 2026 SDR高码率",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/1e5b1f8af1a8"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1VLQlqRlG-qdd61vwIMXRQQ?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "克拉拉与太阳 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/87ece130cebd"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/19Lq8oj58DKMxG3M6GlrrrA?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "MyDouyin聚合追剧工具",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/23c2bba3a8d8"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1DS4a2rSCJfwmOkYyZBzjDQ?pwd=j6a6",
+        "https://pan.baidu.com/share/init?surl=DS4a2rSCJfwmOkYyZBzjDQ&pwd=j6a6"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "信号 第二季 第二个信号 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/6a7f04953337"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/share/init?surl=b0Ek9kgtzTPIGAm_2OL6Eg&pwd=8888"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "第二个信号 信号第二季 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/cc8025de1afd"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1l5W3ZZKTKTduNTpKwbtZ7Q?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "哈哈哈哈哈 特别篇 2026 1207第1期下",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/cde022f2394d"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1eisbHRigGd9pbwnlqHR55A?pwd=a6ty",
+        "https://pan.baidu.com/share/init?surl=eisbHRigGd9pbwnlqHR55A&pwd=a6ty"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "斯特莱克探案集：奔跑的坟墓 2026",
+      "version": "— / 更新2集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/28dc37646f4b",
+        "https://pan.quark.cn/s/6193977274c7"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1g-rVC64B5nqlEvtMj63kkA?pwd=8888",
+        "https://pan.baidu.com/s/1ogSMppY6guLF6BItHDH09g?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "空枪",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/4345fde8d4d0"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1jrdOKYWiSB2yMvxf-9HmIA?pwd=64j7",
+        "https://pan.baidu.com/share/init?surl=jrdOKYWiSB2yMvxf-9HmIA&pwd=64j7"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "少儿有声读物《中华经典故事神话寓言》",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/3d7360298243"
+      ],
+      "baidu": [],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "飞常日志2 2026 中 持更完结",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/ab6affbf9622"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1_VbfUa5YLB_H6yCQO0T3_g?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "地母 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/3ff5e9718bfc"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1KvVznrjTTwoASyzKUSnxHQ?pwd=8888",
+        "https://pan.baidu.com/share/init?surl=KvVznrjTTwoASyzKUSnxHQ&pwd=8888"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "BBC儿童古典音乐启蒙《美妙旋律》1-3季全集",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/a790be333bf2"
+      ],
+      "baidu": [],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
+    {
+      "title": "侦战 偵戰 2026 古天乐 此沙",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/bc328767b79c"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1qmY7RBbciVE6vvbBcwp3AA?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-08T11:47:45.942Z"
+    },
     {
       "title": "叛侣同行：爱欲轮廓 2026 DV",
       "version": "全06集",
@@ -76,18 +801,6 @@
       "at": "2026-12-07T11:43:19.408Z"
     },
     {
-      "title": "玩具总动员5 UHD原盘",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://https://pan.quark.cn/s/860d24fd74c8"
-      ],
-      "baidu": [],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-07T11:43:19.408Z"
-    },
-    {
       "title": "光阴之外",
       "version": "5",
       "category": "国漫（周一到周日）",
@@ -136,27 +849,6 @@
       ],
       "baidu": [],
       "change": "removed",
-      "at": "2026-12-07T11:43:19.408Z"
-    },
-    {
-      "title": "谎言",
-      "version": "全12集 / 更至10集 / —",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/6d5fd725b28f",
-        "https://pan.quark.cn/s/13243db0b454",
-        "https://https://pan.quark.cn/s/13243db0b454"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1DOOiizhCyZzmqNhd3kZqNA?pwd=91sf",
-        "https://pan.baidu.com/share/init?surl=DOOiizhCyZzmqNhd3kZqNA&pwd=91sf",
-        "https://pan.baidu.com/s/1qtbPFyEuRqv0kmvcz7JWxQ?pwd=9njq",
-        "https://pan.baidu.com/s/1BJgnHh0zDLySVgvlnEGrew?pwd=3yvg",
-        "https://https://pan.baidu.com/s/1qtbPFyEuRqv0kmvcz7JWxQ?pwd=9njq",
-        "https://https://pan.baidu.com/s/1BJgnHh0zDLySVgvlnEGrew?pwd=3yvg"
-      ],
-      "change": "updated",
-      "prevVersion": "更至10集 / —",
       "at": "2026-12-07T11:43:19.408Z"
     },
     {
@@ -213,23 +905,6 @@
       "at": "2026-12-07T11:43:19.408Z"
     },
     {
-      "title": "泥面人",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/a52b0c604243",
-        "https://https://pan.quark.cn/s/030cf9dd720d"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1GdkpIX9Jy7Gisj-wYhxcpg?pwd=db34",
-        "https://pan.baidu.com/share/init?surl=GdkpIX9Jy7Gisj-wYhxcpg&pwd=db34",
-        "https://https://pan.baidu.com/s/1wwm9G9meta8hxk-ESdCpOQ?pwd=gts9"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-07T11:43:19.408Z"
-    },
-    {
       "title": "泥面人 2026 海外未删减",
       "version": "—",
       "category": "网盘资源 · 影视",
@@ -256,19 +931,6 @@
       "at": "2026-12-07T11:43:19.408Z"
     },
     {
-      "title": "七龙珠超：比鲁斯 2026 更 CR",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/5c4e769329a3"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1nV0Z_RuAhUiW_dmbkaTAKg?pwd=6666"
-      ],
-      "change": "removed",
-      "at": "2026-12-07T11:43:19.408Z"
-    },
-    {
       "title": "推荐 万妖图录传 第十五季",
       "version": "—",
       "category": "网盘资源 · 影视",
@@ -283,67 +945,6 @@
       "at": "2026-12-07T11:43:19.408Z"
     },
     {
-      "title": "一斩苍穹 2026",
-      "version": "更21集 / 更至20集 / 更20集 / —",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/158d72b0a26a",
-        "https://pan.quark.cn/s/1b9b4b5baf85",
-        "https://pan.quark.cn/s/73cffec892f7",
-        "https://pan.quark.cn/s/32aa679709d5",
-        "https://pan.quark.cn/s/b8de1bdd240a",
-        "https://https://pan.quark.cn/s/158d72b0a26a",
-        "https://https://pan.quark.cn/s/1b9b4b5baf85",
-        "https://pan.quark.cn/s/1de31145879c"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1VZ233IjoklH3s2lpUTXMuQ?pwd=030s",
-        "https://pan.baidu.com/s/1MKKxpvH3FYnN2oOejsOTIg?pwd=q7xm",
-        "https://pan.baidu.com/s/1VuJ1wofpiDoClCqd_DXMrA?pwd=11uj",
-        "https://pan.baidu.com/s/1q1XnP9-VP10If6IJit2UQQ?pwd=6666",
-        "https://https://pan.baidu.com/s/1VZ233IjoklH3s2lpUTXMuQ?pwd=030s",
-        "https://https://pan.baidu.com/s/1MKKxpvH3FYnN2oOejsOTIg?pwd=q7xm",
-        "https://pan.baidu.com/s/1or_Qm5p7mjBwvz4NrOy8pQ?pwd=8888"
-      ],
-      "change": "updated",
-      "prevVersion": "更至20集 / 更20集 / —",
-      "at": "2026-12-07T11:43:19.408Z"
-    },
-    {
-      "title": "牧神记",
-      "version": "66 / 59 / — / 更至111集 / 更111集",
-      "category": "国漫（周一到周日） / 网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/b53acd773be1",
-        "https://pan.quark.cn/s/0d0a39de6c8e",
-        "https://pan.quark.cn/s/40b749a8bf05",
-        "https://pan.quark.cn/s/d2d46136ffa2",
-        "https://pan.quark.cn/s/7ff432cb0745",
-        "https://pan.quark.cn/s/cc816929790f",
-        "https://https://pan.quark.cn/s/0d0a39de6c8e",
-        "https://https://pan.quark.cn/s/cc816929790f",
-        "https://https://pan.quark.cn/s/40b749a8bf05",
-        "https://https://pan.quark.cn/s/d2d46136ffa2",
-        "https://https://pan.quark.cn/s/7ff432cb0745"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/share/init?surl=B35QF0L3hedwCNKrNUsxuA&pwd=8888",
-        "https://pan.baidu.com/s/1UaKm8HUdsXApwtk6e3XAjA?pwd=4iiu",
-        "https://pan.baidu.com/s/1H8e_nqruCu96qE_XbFu1XQ?pwd=oioi",
-        "https://pan.baidu.com/s/1x_NA84qMtq5_DW5E6-BRwA?pwd=6666",
-        "https://pan.baidu.com/s/1r0Gqkp3idedm6xOxPaP2SQ?pwd=ha53",
-        "https://pan.baidu.com/s/1B35QF0L3hedwCNKrNUsxuA?pwd=8888",
-        "https://https://pan.baidu.com/s/1UaKm8HUdsXApwtk6e3XAjA?pwd=4iiu",
-        "https://https://pan.baidu.com/s/1B35QF0L3hedwCNKrNUsxuA?pwd=8888",
-        "https://https://pan.baidu.com/s/1H8e_nqruCu96qE_XbFu1XQ?pwd=oioi",
-        "https://https://pan.baidu.com/s/1x_NA84qMtq5_DW5E6-BRwA?pwd=6666",
-        "https://https://pan.baidu.com/s/1r0Gqkp3idedm6xOxPaP2SQ?pwd=ha53"
-      ],
-      "change": "updated",
-      "prevVersion": "66 / 59 / 更至111集 / 更111集 / —",
-      "at": "2026-12-07T11:43:19.408Z"
-    },
-    {
       "title": "！《持械入宋》 十一季全",
       "version": "—",
       "category": "网盘资源 · 影视",
@@ -353,51 +954,6 @@
       ],
       "baidu": [],
       "change": "removed",
-      "at": "2026-12-07T11:43:19.408Z"
-    },
-    {
-      "title": "仙逆",
-      "version": "124 / 117 / 更至170集 / — / 更至169集",
-      "category": "国漫（周一到周日） / 网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/45b6e7074e57",
-        "https://pan.quark.cn/s/a5f74eb2badc",
-        "https://pan.quark.cn/s/9d6a1f71446c",
-        "https://pan.quark.cn/s/cd4e601c7719",
-        "https://pan.quark.cn/s/800be55cb46c",
-        "https://pan.quark.cn/s/3f03c2b0eb8d",
-        "https://pan.quark.cn/s/c86a42a0fb34",
-        "https://pan.quark.cn/s/a1afe61f0da8",
-        "https://pan.quark.cn/s/d68c708c8798",
-        "https://pan.quark.cn/s/15983e15e8bd",
-        "https://pan.quark.cn/s/0885c05fd775",
-        "https://https://pan.quark.cn/s/15983e15e8bd",
-        "https://https://pan.quark.cn/s/800be55cb46c",
-        "https://https://pan.quark.cn/s/0885c05fd775",
-        "https://https://pan.quark.cn/s/e066dfc2e004",
-        "https://https://pan.quark.cn/s/d68c708c8798",
-        "https://https://pan.quark.cn/s/a1afe61f0da8",
-        "https://https://pan.quark.cn/s/3f03c2b0eb8d",
-        "https://https://pan.quark.cn/s/c86a42a0fb34"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1hLBkW-rsX9X2dQtB8ip3-Q?pwd=6mn9",
-        "https://pan.baidu.com/share/init?surl=hLBkW-rsX9X2dQtB8ip3-Q&pwd=6mn9",
-        "https://pan.baidu.com/s/1ciUHWi1kk6RAvFG_uCcSqg?pwd=8888",
-        "https://pan.baidu.com/share/init?surl=ciUHWi1kk6RAvFG_uCcSqg&pwd=8888",
-        "https://pan.baidu.com/share/init?surl=36FIaBAUwlGgemFIzbDmbw&pwd=b3m7",
-        "https://pan.baidu.com/s/1lDnQyeuuOpCa-6dtVIEI1w?pwd=6666",
-        "https://pan.baidu.com/s/1NvgHSAOIPyp8qWpDk3dNNg?pwd=k59d",
-        "https://pan.baidu.com/s/1GFjuDjpnvgd_wE2QfmJ_NA?pwd=2zhb",
-        "https://pan.baidu.com/s/1Z2sJIQZbW-DiZLHGUB6tUw?pwd=8888",
-        "https://https://pan.baidu.com/s/1GFjuDjpnvgd_wE2QfmJ_NA?pwd=2zhb",
-        "https://https://pan.baidu.com/s/1Z2sJIQZbW-DiZLHGUB6tUw?pwd=8888",
-        "https://https://pan.baidu.com/s/17fWrBpuwwpIC_Tf_SWO9YQ?pwd=8888",
-        "https://https://pan.baidu.com/s/1NvgHSAOIPyp8qWpDk3dNNg?pwd=k59d",
-        "https://https://pan.baidu.com/s/1lDnQyeuuOpCa-6dtVIEI1w?pwd=6666"
-      ],
-      "change": "updated",
-      "prevVersion": "124 / 117 / 更至169集 / —",
       "at": "2026-12-07T11:43:19.408Z"
     },
     {
@@ -624,22 +1180,6 @@
       "at": "2026-12-07T11:43:19.408Z"
     },
     {
-      "title": "黑球 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/6b09cb85b2e8",
-        "https://pan.quark.cn/s/e6729c7d64c9"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1Kdy6roLamaFUplkoKleI3g?pwd=8888",
-        "https://pan.baidu.com/share/init?surl=Kdy6roLamaFUplkoKleI3g&pwd=8888",
-        "https://pan.baidu.com/s/1XbTmFJd8pBG_u3EIWuT0dg?pwd=vc29"
-      ],
-      "change": "added",
-      "at": "2026-12-07T11:43:19.408Z"
-    },
-    {
       "title": "故土 2026",
       "version": "—",
       "category": "网盘资源 · 影视",
@@ -695,20 +1235,6 @@
       "baidu": [
         "https://pan.baidu.com/s/1fJ2v3hh9a7gyigiQilPHLg?pwd=8888",
         "https://pan.baidu.com/share/init?surl=fJ2v3hh9a7gyigiQilPHLg&pwd=8888"
-      ],
-      "change": "added",
-      "at": "2026-12-07T11:43:19.408Z"
-    },
-    {
-      "title": "火旺 2026",
-      "version": "更至3集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/11e376bba557"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1_swemwSNokT7XCGDoHpK5g?pwd=mi9r",
-        "https://pan.baidu.com/share/init?surl=_swemwSNokT7XCGDoHpK5g&pwd=mi9r"
       ],
       "change": "added",
       "at": "2026-12-07T11:43:19.408Z"
@@ -887,35 +1413,6 @@
       "at": "2026-12-04T13:15:45.421Z"
     },
     {
-      "title": "逝去的孩子 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://https://pan.quark.cn/s/46f317ba01b1"
-      ],
-      "baidu": [
-        "https://https://pan.baidu.com/s/1cfTa63tjPoPNeHoVrPCu8A?pwd=6666"
-      ],
-      "change": "added",
-      "at": "2026-12-04T13:15:45.421Z"
-    },
-    {
-      "title": "愚者之夜 NF.1080p",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/b731afd48588",
-        "https://https://pan.quark.cn/s/b731afd48588"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1Kb17p0le8L1VOh9R3qzghQ?pwd=774t",
-        "https://https://pan.baidu.com/s/1Kb17p0le8L1VOh9R3qzghQ?pwd=774t"
-      ],
-      "change": "updated",
-      "prevVersion": "— / 全12集",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
       "title": "冬季동절기 2026",
       "version": "更新2集",
       "category": "网盘资源 · 影视",
@@ -1028,20 +1525,6 @@
       "at": "2026-12-04T12:59:34.228Z"
     },
     {
-      "title": "峡湾 Fjord 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://https://pan.quark.cn/s/48312eaba675"
-      ],
-      "baidu": [
-        "https://https://pan.baidu.com/s/17WKIF-OPhpE52YPHnVkyWg?pwd=b162"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
       "title": "电影 欢迎来龙餐馆 2026 沈腾 蒋奇明",
       "version": "—",
       "category": "网盘资源 · 影视",
@@ -1151,21 +1634,6 @@
       ],
       "change": "updated",
       "prevVersion": "—",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
-      "title": "街头霸王 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/f91e2113c8e6",
-        "https://https://pan.quark.cn/s/508db31789ee"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1E9k2E8MwGrOf88cYZnZNTQ?pwd=4a3y",
-        "https://https://pan.baidu.com/s/1MhdBIo4Ilvkvayfxrw00DQ?pwd=8888"
-      ],
-      "change": "added",
       "at": "2026-12-04T12:59:34.228Z"
     },
     {
@@ -1324,32 +1792,6 @@
       ],
       "baidu": [
         "https://pan.baidu.com/s/1vpq1_MXn4S3NkssZRVUyuQ?pwd=6666"
-      ],
-      "change": "added",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
-      "title": "死神恋人 2026 中",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://https://pan.quark.cn/s/36396d5c07b3"
-      ],
-      "baidu": [
-        "https://https://pan.baidu.com/s/1kasuG3jBqTQDkj-D6Qs0vQ?pwd=6666"
-      ],
-      "change": "added",
-      "at": "2026-12-04T12:59:34.228Z"
-    },
-    {
-      "title": "社交清算",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://https://pan.quark.cn/s/8db2796d5b1f"
-      ],
-      "baidu": [
-        "https://https://pan.baidu.com/s/16bfBY8s1PC7liqpUUjRGBQ?pwd=gxwh"
       ],
       "change": "added",
       "at": "2026-12-04T12:59:34.228Z"
@@ -1532,22 +1974,6 @@
       "at": "2026-12-04T12:05:48.611Z"
     },
     {
-      "title": "七龙珠超：比鲁斯 2026 CR",
-      "version": "— / 更至8集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/5c4e769329a3",
-        "https://pan.quark.cn/s/733187e779e6"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1nV0Z_RuAhUiW_dmbkaTAKg?pwd=6666",
-        "https://pan.baidu.com/s/1AuS26f8-_WrXspNM6P2LZw?pwd=uni6"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-04T12:05:48.611Z"
-    },
-    {
       "title": "斗罗大陆2 绝世唐门",
       "version": "更181集",
       "category": "网盘资源 · 影视",
@@ -1671,30 +2097,6 @@
       "at": "2026-12-04T11:41:29.718Z"
     },
     {
-      "title": "吞噬星空",
-      "version": "207 / 200 / —",
-      "category": "国漫（周一到周日） / 网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/98f935611677",
-        "https://pan.quark.cn/s/1b5fc851b350",
-        "https://pan.quark.cn/s/dd2b91ce9aef",
-        "https://pan.quark.cn/s/0c12dd03941c",
-        "https://pan.quark.cn/s/c699abb81de9",
-        "https://pan.quark.cn/s/7e45ebc5a1c3",
-        "https://pan.quark.cn/s/c718c443ee0a"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1VFyZps6bqdvggQrj1nZGLA?pwd=8888",
-        "https://pan.baidu.com/s/1lZw1dWgQBBcYxB7aIjr4fw?pwd=6e2p",
-        "https://pan.baidu.com/s/1oe1eB-kdXF7GksanFQrLSA?pwd=8888",
-        "https://pan.baidu.com/s/1aZ0G9uQoM53S29HsSyjn5Q?pwd=6666",
-        "https://pan.baidu.com/s/1qmSVgZEgIH6EU86gRBNBCg?pwd=792j"
-      ],
-      "change": "updated",
-      "prevVersion": "207 / 200 / —",
-      "at": "2026-12-04T11:41:29.718Z"
-    },
-    {
       "title": "遮天",
       "version": "145 / 138 / — / 更192集",
       "category": "国漫（周一到周日） / 网盘资源 · 影视",
@@ -1763,24 +2165,6 @@
         "https://pan.baidu.com/s/1B4Oh202iwfYk-8wbzVcW8g?pwd=6666"
       ],
       "change": "removed",
-      "at": "2026-12-04T11:41:29.718Z"
-    },
-    {
-      "title": "万妖图录传 第十五季",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/6131af71352d",
-        "https://pan.quark.cn/s/449f4d5ddd3e",
-        "https://https://pan.quark.cn/s/6131af71352d",
-        "https://https://pan.quark.cn/s/449f4d5ddd3e"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1Q075mOqYKPJqTif0_jurLg?pwd=6666",
-        "https://https://pan.baidu.com/s/1Q075mOqYKPJqTif0_jurLg?pwd=6666"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
       "at": "2026-12-04T11:41:29.718Z"
     },
     {
@@ -1933,30 +2317,6 @@
       "at": "2026-12-03T13:16:07.429Z"
     },
     {
-      "title": "无声的回响 2026",
-      "version": "全14集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/c2ec3780ced7",
-        "https://pan.quark.cn/s/c536c4f97673",
-        "https://pan.quark.cn/s/be5ad03aa7e0",
-        "https://https://pan.quark.cn/s/2a84abae1b19",
-        "https://https://pan.quark.cn/s/c2ec3780ced7",
-        "https://https://pan.quark.cn/s/c536c4f97673"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1VCIixDgwwnzE-qS8QR3QGQ?pwd=8888",
-        "https://pan.baidu.com/s/1AY7EuMi_rvvppNtNaqPhXg?pwd=6666",
-        "https://pan.baidu.com/s/18ReMsl1ckHd8at5Mmz7r8A?pwd=3eh2",
-        "https://https://pan.baidu.com/s/18ReMsl1ckHd8at5Mmz7r8A?pwd=3eh2",
-        "https://https://pan.baidu.com/s/1VCIixDgwwnzE-qS8QR3QGQ?pwd=8888",
-        "https://https://pan.baidu.com/s/1AY7EuMi_rvvppNtNaqPhXg?pwd=6666"
-      ],
-      "change": "updated",
-      "prevVersion": "全14集",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
       "title": "小镇魔发师 第二季 2026 中",
       "version": "—",
       "category": "网盘资源 · 影视",
@@ -1986,22 +2346,6 @@
       ],
       "change": "updated",
       "prevVersion": "全12集",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "扯淡电影史 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/0d3a26b7c216",
-        "https://https://pan.quark.cn/s/0d3a26b7c216"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1et-ykxYr9gInlHIvhU86Xw?pwd=bthb",
-        "https://https://pan.baidu.com/s/1et-ykxYr9gInlHIvhU86Xw?pwd=bthb"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
       "at": "2026-12-03T13:16:07.429Z"
     },
     {
@@ -2205,126 +2549,6 @@
       ],
       "change": "updated",
       "prevVersion": "—",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "两京十五日 2026",
-      "version": "全26集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/7473c7ba1837",
-        "https://pan.quark.cn/s/b857e7561a53",
-        "https://https://pan.quark.cn/s/51a7769352e3",
-        "https://https://pan.quark.cn/s/b857e7561a53"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/11YBLd31ZQCcwLJvCoCrFGg?pwd=3v8p",
-        "https://pan.baidu.com/s/1Up9n8_JaNU6HvQdLdEjMjQ?pwd=8888",
-        "https://https://pan.baidu.com/s/11YBLd31ZQCcwLJvCoCrFGg?pwd=3v8p",
-        "https://https://pan.baidu.com/s/1Up9n8_JaNU6HvQdLdEjMjQ?pwd=8888"
-      ],
-      "change": "updated",
-      "prevVersion": "全26集",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "武动乾坤 第七季 2026",
-      "version": "更至3集 / 更3集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/4a2fadc84f4d",
-        "https://pan.quark.cn/s/705cc73b62ec",
-        "https://https://pan.quark.cn/s/4a2fadc84f4d",
-        "https://https://pan.quark.cn/s/705cc73b62ec"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1S9M2PxCBzQ5kbC8JUvDv9A?pwd=y83f",
-        "https://pan.baidu.com/s/1i4zpL5bHPeEi48VITyWh_g?pwd=8888",
-        "https://https://pan.baidu.com/s/1S9M2PxCBzQ5kbC8JUvDv9A?pwd=y83f",
-        "https://https://pan.baidu.com/s/1i4zpL5bHPeEi48VITyWh_g?pwd=8888"
-      ],
-      "change": "updated",
-      "prevVersion": "更至3集 / 更3集",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "黄蜂 第四季 最终季 中",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/96c693aaaee7",
-        "https://https://pan.quark.cn/s/96c693aaaee7"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1CvnQ2WED5UzGDHKb67KtPQ?pwd=6666",
-        "https://https://pan.baidu.com/s/1CvnQ2WED5UzGDHKb67KtPQ?pwd=6666"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "两京十五日 2026 超前",
-      "version": "更新26集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/3ed5456434de",
-        "https://https://pan.quark.cn/s/3ed5456434de"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1OcGoYKsc8sOh6dFLhZo6pQ?pwd=6666",
-        "https://https://pan.baidu.com/s/1OcGoYKsc8sOh6dFLhZo6pQ?pwd=6666"
-      ],
-      "change": "updated",
-      "prevVersion": "更新26集",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "两京十五日 DV杜比视界",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/540c723fb233",
-        "https://https://pan.quark.cn/s/137d19236ab1"
-      ],
-      "baidu": [],
-      "change": "updated",
-      "prevVersion": "— / 更14集",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "武动乾坤 第七季 2026 炎帝终章",
-      "version": "更3集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/979b7b195ad4",
-        "https://pan.quark.cn/s/53ae6a806be5",
-        "https://pan.quark.cn/s/aec2d2686326",
-        "https://https://pan.quark.cn/s/979b7b195ad4",
-        "https://https://pan.quark.cn/s/53ae6a806be5",
-        "https://https://pan.quark.cn/s/aec2d2686326"
-      ],
-      "baidu": [
-        "https://https://pan.baidu.com/s/1K80r4uMzvvOJBHF5GEh0iQ?pwd=6666"
-      ],
-      "change": "updated",
-      "prevVersion": "更3集",
-      "at": "2026-12-03T13:16:07.429Z"
-    },
-    {
-      "title": "复更 武动乾坤 第七季 2026 臻享——武祖归来！",
-      "version": "更03集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/d60568854169",
-        "https://https://pan.quark.cn/s/d60568854169"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1IfETNHfPt4gRirzHfNUxWA?pwd=9s5o",
-        "https://https://pan.baidu.com/s/1IfETNHfPt4gRirzHfNUxWA?pwd=9s5o"
-      ],
-      "change": "updated",
-      "prevVersion": "更03集",
       "at": "2026-12-03T13:16:07.429Z"
     },
     {
@@ -2688,19 +2912,6 @@
       ],
       "change": "updated",
       "prevVersion": "全16集 / —",
-      "at": "2026-12-03T12:48:52.312Z"
-    },
-    {
-      "title": "蓝色星球 第三季 蓝色星球3 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/76d384178696"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1QO4fbrlR-IbOsSHMyESiCg?pwd=htvy"
-      ],
-      "change": "added",
       "at": "2026-12-03T12:48:52.312Z"
     },
     {
@@ -3350,386 +3561,6 @@
       ],
       "change": "removed",
       "at": "2026-12-01T12:07:43.126Z"
-    },
-    {
-      "title": "《今天是太阳雨》",
-      "version": "全24集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/de34588d7e11"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1cPQ5lhPHxVnxsORT3Ap8nw?pwd=kv4m"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:25:08.929Z"
-    },
-    {
-      "title": "复仇者联盟4：终局之战",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/5d9bb9619c52"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1FREqOHQZM16yPnbpW0aCTw?pwd=jwc7"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:25:08.929Z"
-    },
-    {
-      "title": "经典寓言故事动画，轻松启蒙语言与品格",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/7e77cc2a5538"
-      ],
-      "baidu": [],
-      "change": "added",
-      "at": "2026-11-30T12:25:08.929Z"
-    },
-    {
-      "title": "杨安平--绩效与激励 绩效激励专家是如何练成的 视频 70节",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/23323cff78ca"
-      ],
-      "baidu": [],
-      "change": "added",
-      "at": "2026-11-30T12:25:08.929Z"
-    },
-    {
-      "title": "儿童纪录片分享",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [],
-      "baidu": [
-        "https://pan.baidu.com/s/1AF6hcMJz2FhmdTFEzWASSA?pwd=sao7"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:25:08.929Z"
-    },
-    {
-      "title": "可以爱吗 Pls.Love รักได้ไหม 2026",
-      "version": "全8集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/954e85a54d71"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1PfLn5E5WupgHZoI473h6uA?pwd=qwey"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:25:08.929Z"
-    },
-    {
-      "title": "急诊室的奇迹",
-      "version": "全8集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/82aee36fc42f"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1MAwshgV6YCQSY5QWQ7U3xg?pwd=97fs"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:17:46.305Z"
-    },
-    {
-      "title": "重生密码 2026 臻彩MAX+ 60FPS",
-      "version": "更新3集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/c90e26b02ae6"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1RD__6AxHVCs4u0lAY6iFWw?pwd=6666"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:17:46.305Z"
-    },
-    {
-      "title": "晚酌的流派5：秋・冬篇",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [],
-      "baidu": [
-        "https://pan.baidu.com/s/1BQUDGV501B-fRaUoZVfqXw?pwd=awj2"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:17:46.305Z"
-    },
-    {
-      "title": "LOST10",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [],
-      "baidu": [
-        "https://pan.baidu.com/s/11uZpEEf4l3edTP5_hLbmPw?pwd=7yay"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:11:16.614Z"
-    },
-    {
-      "title": "老千4：别西卜之歌",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [],
-      "baidu": [
-        "https://pan.baidu.com/s/1n7ZUFAKAcFhCkhqMe7ip3g?pwd=1s1y"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:11:16.614Z"
-    },
-    {
-      "title": "斗破苍穹",
-      "version": "182 / 175",
-      "category": "国漫（周一到周日）",
-      "quark": [
-        "https://pan.quark.cn/s/691a23418711",
-        "https://pan.quark.cn/s/70ac6871c5ee"
-      ],
-      "baidu": [],
-      "change": "updated",
-      "prevVersion": "182 / 175 / 更12集 / —",
-      "at": "2026-11-30T12:11:16.614Z"
-    },
-    {
-      "title": "蓝色星球 第三季",
-      "version": "更至3集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/31b03b7f598a"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1nWnVViCvLRpQTGf9nI0Jhg?pwd=8888"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:11:16.614Z"
-    },
-    {
-      "title": "药屋少女的呢喃 第三季",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [],
-      "baidu": [
-        "https://pan.baidu.com/s/1kBj7B1lNVFUucwl1reH0rA?pwd=pb64"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:11:16.614Z"
-    },
-    {
-      "title": "重生密码 2026",
-      "version": "更至3集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/7413bf3868de"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1dKO2UTQZ6C6uj1GP5Frvvg?pwd=8888"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:11:16.614Z"
-    },
-    {
-      "title": "绝境反击 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/4c2e34734282"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1-OPH3Z3w34qTSsFgHluUZA?pwd=6666"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:11:16.614Z"
-    },
-    {
-      "title": "伟大的长征 2026",
-      "version": "全60集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/5a910e968f89"
-      ],
-      "baidu": [],
-      "change": "removed",
-      "at": "2026-11-30T12:11:16.614Z"
-    },
-    {
-      "title": "成为休曼 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/c64b95598b2c"
-      ],
-      "baidu": [],
-      "change": "removed",
-      "at": "2026-11-30T12:11:16.614Z"
-    },
-    {
-      "title": "艾伦 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/9b1e34d63ecd"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1QCxrlLO1qXQGZRUVz2RArg?pwd=6666"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:11:16.614Z"
-    },
-    {
-      "title": "幻视任务",
-      "version": "全8集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/4ac622664996"
-      ],
-      "baidu": [],
-      "change": "removed",
-      "at": "2026-11-30T12:11:16.614Z"
-    },
-    {
-      "title": "妇联4 含彩蛋",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [],
-      "baidu": [
-        "https://pan.baidu.com/s/1LyB__lVduQUPHGyRC1LKZg?pwd=fq4B"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:11:16.614Z"
-    },
-    {
-      "title": "doctorX：白色黑手党时代",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [],
-      "baidu": [
-        "https://pan.baidu.com/s/1wXcwHE_H1gpd91wQvm6_Cw?pwd=sauq"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:01:26.401Z"
-    },
-    {
-      "title": "短剧！《持械入宋》 十一季全",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/9c7d11139503"
-      ],
-      "baidu": [],
-      "change": "removed",
-      "at": "2026-11-30T12:01:26.401Z"
-    },
-    {
-      "title": "嗜血法医：杀魔复生 第二季",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [],
-      "baidu": [
-        "https://pan.baidu.com/s/14jdQ2lfeGeDTU0SsloIK1A?pwd=rnrn"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:01:26.401Z"
-    },
-    {
-      "title": "交换身份过圣诞 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/eeca981882b2"
-      ],
-      "baidu": [],
-      "change": "removed",
-      "at": "2026-11-30T12:01:26.401Z"
-    },
-    {
-      "title": "安东尼·麦凯新剧 12 12 12 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/e17ee4a36463"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/11Y7RcG9cn9TE9brRM-Tnew?pwd=6666"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:01:26.401Z"
-    },
-    {
-      "title": "奥德赛",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/cf5e39fb74fb"
-      ],
-      "baidu": [],
-      "change": "removed",
-      "at": "2026-11-30T12:01:26.401Z"
-    },
-    {
-      "title": "心乡迷踪 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/3d6b2dd56d5e"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1TPru1sQJxTiaKaMJVbpnfw?pwd=6666"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:01:26.401Z"
-    },
-    {
-      "title": "谁是爱丽丝Hunting Alice Bell 2026",
-      "version": "全6集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/a3e6bc75de71"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1q1Oq7912IqqZNKXPjbzNLg?pwd=6666"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:01:26.401Z"
-    },
-    {
-      "title": "尚公主 2026",
-      "version": "全40集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/921a3d1be856"
-      ],
-      "baidu": [],
-      "change": "removed",
-      "at": "2026-11-30T12:01:26.401Z"
-    },
-    {
-      "title": "猛鬼乐园 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/95ff476a34a3"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1o6nnsHZVDeGoDSlhFgef4w?pwd=6666"
-      ],
-      "change": "removed",
-      "at": "2026-11-30T12:01:26.401Z"
-    },
-    {
-      "title": "生活大爆炸 全十二季",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/d53dc58ac5bb"
-      ],
-      "baidu": [],
-      "change": "removed",
-      "at": "2026-11-30T12:01:26.401Z"
     }
   ]
 }
