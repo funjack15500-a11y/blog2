@@ -1,13 +1,68 @@
 {
-  "generatedAt": "2026-12-08T11:47:45.942Z",
+  "generatedAt": "2026-12-08T12:00:39.928Z",
   "windowDays": 7,
   "site": "https://resourceai.de5.net/",
   "total": 1073,
   "changed": 265,
   "added": 84,
-  "updated": 44,
-  "removed": 137,
+  "updated": 43,
+  "removed": 138,
   "items": [
+    {
+      "title": "牧神记",
+      "version": "66 / 59 / — / 更至112集 / 更至111集 / 更111集",
+      "category": "国漫（周一到周日） / 网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/b53acd773be1",
+        "https://pan.quark.cn/s/66c6ad8269cb",
+        "https://pan.quark.cn/s/cc816929790f",
+        "https://pan.quark.cn/s/0d0a39de6c8e",
+        "https://pan.quark.cn/s/40b749a8bf05",
+        "https://pan.quark.cn/s/d2d46136ffa2",
+        "https://pan.quark.cn/s/7ff432cb0745"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/share/init?surl=B35QF0L3hedwCNKrNUsxuA&pwd=8888",
+        "https://pan.baidu.com/s/1cyQqj_WewCidA2KJG2PUJw?pwd=fdb7",
+        "https://pan.baidu.com/share/init?surl=cyQqj_WewCidA2KJG2PUJw&pwd=fdb7",
+        "https://pan.baidu.com/s/1B35QF0L3hedwCNKrNUsxuA?pwd=8888",
+        "https://pan.baidu.com/s/1UaKm8HUdsXApwtk6e3XAjA?pwd=4iiu",
+        "https://pan.baidu.com/s/1H8e_nqruCu96qE_XbFu1XQ?pwd=oioi",
+        "https://pan.baidu.com/s/1x_NA84qMtq5_DW5E6-BRwA?pwd=6666",
+        "https://pan.baidu.com/s/1r0Gqkp3idedm6xOxPaP2SQ?pwd=ha53"
+      ],
+      "change": "updated",
+      "prevVersion": "66 / 59 / — / 更至112集 / 更至111集 / 更111集",
+      "at": "2026-12-08T12:00:39.928Z"
+    },
+    {
+      "title": "无声的回响 2026",
+      "version": "全14集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/c2ec3780ced7",
+        "https://pan.quark.cn/s/c536c4f97673",
+        "https://pan.quark.cn/s/be5ad03aa7e0"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1VCIixDgwwnzE-qS8QR3QGQ?pwd=8888",
+        "https://pan.baidu.com/s/1AY7EuMi_rvvppNtNaqPhXg?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "全14集",
+      "at": "2026-12-08T12:00:39.928Z"
+    },
+    {
+      "title": "扯淡电影史 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/0d3a26b7c216"
+      ],
+      "baidu": [],
+      "change": "removed",
+      "at": "2026-12-08T12:00:39.928Z"
+    },
     {
       "title": "玩具总动员5 UHD原盘",
       "version": "—",
@@ -95,31 +150,6 @@
       ],
       "change": "updated",
       "prevVersion": "更21集 / 更至20集 / 更20集 / —",
-      "at": "2026-12-08T11:47:45.942Z"
-    },
-    {
-      "title": "牧神记",
-      "version": "66 / 59 / — / 更至112集 / 更至111集 / 更111集",
-      "category": "国漫（周一到周日） / 网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/b53acd773be1",
-        "https://pan.quark.cn/s/66c6ad8269cb",
-        "https://pan.quark.cn/s/0d0a39de6c8e",
-        "https://pan.quark.cn/s/40b749a8bf05",
-        "https://pan.quark.cn/s/d2d46136ffa2",
-        "https://pan.quark.cn/s/7ff432cb0745"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/share/init?surl=B35QF0L3hedwCNKrNUsxuA&pwd=8888",
-        "https://pan.baidu.com/s/1cyQqj_WewCidA2KJG2PUJw?pwd=fdb7",
-        "https://pan.baidu.com/share/init?surl=cyQqj_WewCidA2KJG2PUJw&pwd=fdb7",
-        "https://pan.baidu.com/s/1UaKm8HUdsXApwtk6e3XAjA?pwd=4iiu",
-        "https://pan.baidu.com/s/1H8e_nqruCu96qE_XbFu1XQ?pwd=oioi",
-        "https://pan.baidu.com/s/1x_NA84qMtq5_DW5E6-BRwA?pwd=6666",
-        "https://pan.baidu.com/s/1r0Gqkp3idedm6xOxPaP2SQ?pwd=ha53"
-      ],
-      "change": "updated",
-      "prevVersion": "66 / 59 / — / 更至111集 / 更111集",
       "at": "2026-12-08T11:47:45.942Z"
     },
     {
@@ -335,36 +365,6 @@
       "baidu": [
         "https://pan.baidu.com/s/1Q075mOqYKPJqTif0_jurLg?pwd=6666"
       ],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-08T11:47:45.942Z"
-    },
-    {
-      "title": "无声的回响 2026",
-      "version": "全14集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/c2ec3780ced7",
-        "https://pan.quark.cn/s/c536c4f97673",
-        "https://pan.quark.cn/s/be5ad03aa7e0"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1VCIixDgwwnzE-qS8QR3QGQ?pwd=8888",
-        "https://pan.baidu.com/s/1AY7EuMi_rvvppNtNaqPhXg?pwd=6666",
-        "https://pan.baidu.com/s/18ReMsl1ckHd8at5Mmz7r8A?pwd=3eh2"
-      ],
-      "change": "updated",
-      "prevVersion": "全14集",
-      "at": "2026-12-08T11:47:45.942Z"
-    },
-    {
-      "title": "扯淡电影史 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/0d3a26b7c216"
-      ],
-      "baidu": [],
       "change": "updated",
       "prevVersion": "—",
       "at": "2026-12-08T11:47:45.942Z"
