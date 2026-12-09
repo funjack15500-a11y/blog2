@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:53:35.440Z",
+  "generatedAt": "2026-12-09T09:55:54.178Z",
   "windowDays": 7,
   "site": "https://resourceai.de5.net/",
   "total": 1073,
@@ -10,7 +10,7 @@
   "items": [
     {
       "title": "牧神记",
-      "version": "66 / 59 / — / 更至112集",
+      "version": "66 / 59 / — / 更至112集 / 更112集",
       "category": "国漫（周一到周日） / 网盘资源 · 影视",
       "quark": [
         "https://pan.quark.cn/s/b53acd773be1",
@@ -21,11 +21,24 @@
         "https://pan.baidu.com/share/init?surl=B35QF0L3hedwCNKrNUsxuA&pwd=8888",
         "https://pan.baidu.com/s/1cyQqj_WewCidA2KJG2PUJw?pwd=fdb7",
         "https://pan.baidu.com/share/init?surl=cyQqj_WewCidA2KJG2PUJw&pwd=fdb7",
-        "https://pan.baidu.com/s/1B35QF0L3hedwCNKrNUsxuA?pwd=8888"
+        "https://pan.baidu.com/s/1B35QF0L3hedwCNKrNUsxuA?pwd=8888",
+        "https://pan.baidu.com/s/1H8e_nqruCu96qE_XbFu1XQ?pwd=oioi"
       ],
       "change": "updated",
-      "prevVersion": "66 / 59 / — / 更至112集 / 更至111集 / 更111集",
-      "at": "2026-12-09T09:53:35.440Z"
+      "prevVersion": "66 / 59 / — / 更至112集",
+      "at": "2026-12-09T09:55:54.178Z"
+    },
+    {
+      "title": "两京十五日 2026",
+      "version": "全26集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://https://pan.quark.cn/s/51a7769352e3"
+      ],
+      "baidu": [],
+      "change": "updated",
+      "prevVersion": "全26集",
+      "at": "2026-12-09T09:55:54.178Z"
     },
     {
       "title": "无声的回响 2026",
@@ -127,20 +140,6 @@
         "https://pan.baidu.com/s/1Q075mOqYKPJqTif0_jurLg?pwd=6666"
       ],
       "change": "removed",
-      "at": "2026-12-09T09:53:35.440Z"
-    },
-    {
-      "title": "两京十五日 2026",
-      "version": "全26集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://https://pan.quark.cn/s/51a7769352e3"
-      ],
-      "baidu": [
-        "https://https://pan.baidu.com/s/11YBLd31ZQCcwLJvCoCrFGg?pwd=3v8p"
-      ],
-      "change": "updated",
-      "prevVersion": "全26集",
       "at": "2026-12-09T09:53:35.440Z"
     },
     {
