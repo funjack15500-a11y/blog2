@@ -1,13 +1,121 @@
 {
-  "generatedAt": "2026-12-10T11:34:16.734Z",
+  "generatedAt": "2026-12-10T12:00:39.146Z",
   "windowDays": 7,
   "site": "https://resourceai.de5.net/",
   "total": 1073,
-  "changed": 268,
+  "changed": 270,
   "added": 92,
-  "updated": 30,
-  "removed": 146,
+  "updated": 31,
+  "removed": 147,
   "items": [
+    {
+      "title": "一念永恒",
+      "version": "— / 更至23集 / 更23集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/c350a6267582",
+        "https://pan.quark.cn/s/dd704470855b",
+        "https://pan.quark.cn/s/54907ca20d40"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1die_srVOTkbYSEf1NLxyyw?pwd=8888",
+        "https://pan.baidu.com/s/1fBEwvo_tqeLE0aieYf9CJA?pwd=abni",
+        "https://pan.baidu.com/share/init?surl=fBEwvo_tqeLE0aieYf9CJA&pwd=abni",
+        "https://pan.baidu.com/share/init?surl=die_srVOTkbYSEf1NLxyyw&pwd=8888",
+        "https://pan.baidu.com/s/13PbxntUmgYc2yMmwK0-Svw?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "— / 更至23集 / 更至22集 / 更22集",
+      "at": "2026-12-10T12:00:39.146Z"
+    },
+    {
+      "title": "遮天",
+      "version": "145 / 138 / 更192集 / —",
+      "category": "国漫（周一到周日） / 网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/99758a147076",
+        "https://pan.quark.cn/s/48c3e1f14a15",
+        "https://pan.quark.cn/s/46033dd80224",
+        "https://pan.quark.cn/s/acd44b3604db",
+        "https://pan.quark.cn/s/e2ac14f20ce8",
+        "https://pan.quark.cn/s/e6a7826a4085"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1H5afbLazwWgVJl52WlRbzg?pwd=6666",
+        "https://pan.baidu.com/s/1rZSldc1KfRszMHykZfaIiA?pwd=kk5w",
+        "https://pan.baidu.com/share/init?surl=rZSldc1KfRszMHykZfaIiA&pwd=kk5w",
+        "https://pan.baidu.com/share/init?surl=ASmbo08y-gqf0bwtQ8geww&pwd=8888",
+        "https://pan.baidu.com/s/1T1tSB3tmpl4gsbxbAobRKw?pwd=8888",
+        "https://pan.baidu.com/share/init?surl=T1tSB3tmpl4gsbxbAobRKw&pwd=8888",
+        "https://pan.baidu.com/s/1ASmbo08y-gqf0bwtQ8geww?pwd=8888",
+        "https://pan.baidu.com/s/1tXEeTBKg1vRTx2u1ROM1jQ?pwd=9tps"
+      ],
+      "change": "updated",
+      "prevVersion": "145 / 138 / 更192集 / —",
+      "at": "2026-12-10T12:00:39.146Z"
+    },
+    {
+      "title": "一斩苍穹 2026",
+      "version": "更21集 / — / 更至21集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/158d72b0a26a",
+        "https://pan.quark.cn/s/1b9b4b5baf85",
+        "https://pan.quark.cn/s/1de31145879c",
+        "https://pan.quark.cn/s/d945d8431898",
+        "https://pan.quark.cn/s/32aa679709d5",
+        "https://pan.quark.cn/s/b8de1bdd240a"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1VZ233IjoklH3s2lpUTXMuQ?pwd=030s",
+        "https://pan.baidu.com/s/1MKKxpvH3FYnN2oOejsOTIg?pwd=q7xm",
+        "https://pan.baidu.com/s/1or_Qm5p7mjBwvz4NrOy8pQ?pwd=8888",
+        "https://pan.baidu.com/s/1Mcd4it8pRpGcD9zOLfLsEA?pwd=3f3e",
+        "https://pan.baidu.com/share/init?surl=Mcd4it8pRpGcD9zOLfLsEA&pwd=3f3e",
+        "https://pan.baidu.com/share/init?surl=or_Qm5p7mjBwvz4NrOy8pQ&pwd=8888",
+        "https://pan.baidu.com/s/1q1XnP9-VP10If6IJit2UQQ?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "更21集 / — / 更至21集",
+      "at": "2026-12-10T12:00:39.146Z"
+    },
+    {
+      "title": "核潜密令 2026",
+      "version": "全7集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/f798b8daaf51"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1JmnLOKyPcDsR79ObH4UulQ?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "全7集",
+      "at": "2026-12-10T12:00:39.146Z"
+    },
+    {
+      "title": "古乐风华录 DV杜比视界",
+      "version": "更08集",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/2c57d6c1da2e"
+      ],
+      "baidu": [],
+      "change": "updated",
+      "prevVersion": "更08集",
+      "at": "2026-12-10T12:00:39.146Z"
+    },
+    {
+      "title": "淮南子传奇动画",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/f3a9db4c6757"
+      ],
+      "baidu": [],
+      "change": "removed",
+      "at": "2026-12-10T12:00:39.146Z"
+    },
     {
       "title": "百日谎言",
       "version": "全16集",
@@ -47,51 +155,6 @@
       ],
       "change": "updated",
       "prevVersion": "207 / 200 / —",
-      "at": "2026-12-10T11:34:16.734Z"
-    },
-    {
-      "title": "一念永恒",
-      "version": "— / 更至23集 / 更至22集 / 更22集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/c350a6267582",
-        "https://pan.quark.cn/s/dd704470855b",
-        "https://pan.quark.cn/s/dbb8b3fb244e",
-        "https://pan.quark.cn/s/32f55dcc0e5b"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1die_srVOTkbYSEf1NLxyyw?pwd=8888",
-        "https://pan.baidu.com/s/1fBEwvo_tqeLE0aieYf9CJA?pwd=abni",
-        "https://pan.baidu.com/share/init?surl=fBEwvo_tqeLE0aieYf9CJA&pwd=abni",
-        "https://pan.baidu.com/share/init?surl=die_srVOTkbYSEf1NLxyyw&pwd=8888",
-        "https://pan.baidu.com/s/1I5PEuIgARp1GKJDK6tYTYQ?pwd=fgkv"
-      ],
-      "change": "updated",
-      "prevVersion": "— / 更至23集 / 更至22集 / 更22集",
-      "at": "2026-12-10T11:34:16.734Z"
-    },
-    {
-      "title": "遮天",
-      "version": "145 / 138 / 更192集 / —",
-      "category": "国漫（周一到周日） / 网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/99758a147076",
-        "https://pan.quark.cn/s/48c3e1f14a15",
-        "https://pan.quark.cn/s/46033dd80224",
-        "https://pan.quark.cn/s/acd44b3604db",
-        "https://pan.quark.cn/s/e6a7826a4085"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1H5afbLazwWgVJl52WlRbzg?pwd=6666",
-        "https://pan.baidu.com/s/1rZSldc1KfRszMHykZfaIiA?pwd=kk5w",
-        "https://pan.baidu.com/share/init?surl=rZSldc1KfRszMHykZfaIiA&pwd=kk5w",
-        "https://pan.baidu.com/share/init?surl=ASmbo08y-gqf0bwtQ8geww&pwd=8888",
-        "https://pan.baidu.com/s/1T1tSB3tmpl4gsbxbAobRKw?pwd=8888",
-        "https://pan.baidu.com/share/init?surl=T1tSB3tmpl4gsbxbAobRKw&pwd=8888",
-        "https://pan.baidu.com/s/1tXEeTBKg1vRTx2u1ROM1jQ?pwd=9tps"
-      ],
-      "change": "updated",
-      "prevVersion": "145 / 138 / 更192集 / —",
       "at": "2026-12-10T11:34:16.734Z"
     },
     {
@@ -141,28 +204,6 @@
       ],
       "change": "updated",
       "prevVersion": "—",
-      "at": "2026-12-10T11:34:16.734Z"
-    },
-    {
-      "title": "一斩苍穹 2026",
-      "version": "更21集 / — / 更至21集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/158d72b0a26a",
-        "https://pan.quark.cn/s/1b9b4b5baf85",
-        "https://pan.quark.cn/s/1de31145879c",
-        "https://pan.quark.cn/s/d945d8431898"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1VZ233IjoklH3s2lpUTXMuQ?pwd=030s",
-        "https://pan.baidu.com/s/1MKKxpvH3FYnN2oOejsOTIg?pwd=q7xm",
-        "https://pan.baidu.com/s/1or_Qm5p7mjBwvz4NrOy8pQ?pwd=8888",
-        "https://pan.baidu.com/s/1Mcd4it8pRpGcD9zOLfLsEA?pwd=3f3e",
-        "https://pan.baidu.com/share/init?surl=Mcd4it8pRpGcD9zOLfLsEA&pwd=3f3e",
-        "https://pan.baidu.com/share/init?surl=or_Qm5p7mjBwvz4NrOy8pQ&pwd=8888"
-      ],
-      "change": "updated",
-      "prevVersion": "更21集 / — / 更至21集 / 更至20集 / 更20集",
       "at": "2026-12-10T11:34:16.734Z"
     },
     {
@@ -2599,22 +2640,6 @@
       ],
       "change": "updated",
       "prevVersion": "全6集 / 全06集",
-      "at": "2026-12-04T12:05:48.611Z"
-    },
-    {
-      "title": "核潜密令 2026",
-      "version": "全7集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/f798b8daaf51",
-        "https://pan.quark.cn/s/91a8c11a68ea"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1JmnLOKyPcDsR79ObH4UulQ?pwd=6666",
-        "https://pan.baidu.com/s/1rgZLZJzW1JKocYr88KtRlw?pwd=8888"
-      ],
-      "change": "updated",
-      "prevVersion": "全7集",
       "at": "2026-12-04T12:05:48.611Z"
     },
     {
