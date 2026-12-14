@@ -139,6 +139,15 @@ try {
     Log "补解析失败：$($_.Exception.Message)"
 }
 
+# 4.5 链接验活：失效链接写进 tools\dead-links.json，manual 层直接清理，sync 时自动跳过
+try {
+    $check = & $NODE (Join-Path $ROOT "tools\check-links.mjs") --apply --max=320 --concurrency=10 2>&1
+    $checkText = ($check | Out-String).Trim() -replace "`r?`n", " | "
+    Log ("验活：" + $checkText)
+} catch {
+    Log "验活失败：$($_.Exception.Message)"
+}
+
 # 5. 同步小站（内部会重算 updates.json）
 Push-Location -LiteralPath $ROOT
 try {

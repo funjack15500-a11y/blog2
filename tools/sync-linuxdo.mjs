@@ -16,6 +16,33 @@ const PROVIDER_FIELD = { 夸克网盘: "quark", 百度网盘: "baidu", 阿里云
 const rowKey = (r) => `${r.title}|${r.quark || ""}|${r.baidu || ""}|${r.aliyun || ""}`;
 const blankLinks = () => ({ quark: "", baidu: "", aliyun: "" });
 
+// check-links.mjs 验活后写下的失效清单；命中的链接不再输出，只剩失效链接的整行丢弃。
+// 同一份分享有「/s/<id>」与「/share/init?surl=<id>」两种写法，按分享 ID 归一化后再比对。
+const deadFile = path.join(root, "tools", "dead-links.json");
+const shareKey = (url) => {
+  const u = String(url || "");
+  const quark = u.match(/pan\.quark\.cn\/s\/([A-Za-z0-9]+)/);
+  if (quark) return `quark:${quark[1]}`;
+  const baiduShort = u.match(/pan\.baidu\.com\/s\/([A-Za-z0-9_-]+)/);
+  if (baiduShort) return `baidu:${baiduShort[1]}`;
+  const baiduInit = u.match(/pan\.baidu\.com\/share\/init\?surl=([A-Za-z0-9_-]+)/);
+  if (baiduInit) return `baidu:${baiduInit[1]}`;
+  const aliyun = u.match(/(?:aliyundrive|alipan)\.com\/s\/([A-Za-z0-9]+)/);
+  if (aliyun) return `aliyun:${aliyun[1]}`;
+  return "";
+};
+const deadLinks = (() => {
+  if (!fs.existsSync(deadFile)) return new Set();
+  try {
+    const data = JSON.parse(fs.readFileSync(deadFile, "utf8"));
+    return new Set(Object.keys(data.urls || {}));
+  } catch {
+    return new Set();
+  }
+})();
+const deadKeys = new Set([...deadLinks].map(shareKey).filter(Boolean));
+const isDead = (url) => deadLinks.has(url) || (shareKey(url) && deadKeys.has(shareKey(url)));
+
 // 聚合站里的 publishedAt 是 UTC ISO 串，直接 slice(0,10) 会把凌晨发的帖显示成前一天，
 // 这里统一换算成北京时间再取日期。
 function cstDate(value) {
@@ -234,6 +261,7 @@ const push = (row) => {
 const KEEP_TYPES = new Set(["影视"]);
 
 // 先保留上几次同步进来的条目，避免它们退出 7 天窗口后从库里消失
+let droppedExistingDead = 0;
 for (const row of existingRows()) {
   const title = tidyTitle(row.title);
   if (!title) continue;
@@ -249,11 +277,25 @@ for (const row of existingRows()) {
   if (/^\d{3,4}\s*(短剧|影视|电影|剧集|资源)/.test(title)) continue;
   // 「11.21 国剧 A、B、C」「11月21日短剧日更」这类多剧清单帖，一条顶十几部，会把列表刷成流水账
   if (/^\d{1,2}\.\d{1,2}\s*[^、]*、/.test(title) || /短剧日更/.test(title) || /^\d+(\s+\d+)+$/.test(title)) continue;
-  push({ ...row, title });
+  // 历史行也要过验活：判死的链接摘掉，一条活链接都不剩就整行丢弃
+  const kept = { ...row };
+  let hadLink = false;
+  let aliveLink = false;
+  for (const field of ["quark", "baidu", "aliyun"]) {
+    if (!kept[field]) continue;
+    hadLink = true;
+    if (isDead(kept[field])) delete kept[field];
+    else aliveLink = true;
+  }
+  if (hadLink && !aliveLink) {
+    droppedExistingDead++;
+    continue;
+  }
+  push({ ...kept, title });
 }
 
 let added = 0;
-const skipped = { 其他网盘: 0, 无链接: 0, 非影视: 0, 无片名: 0 };
+const skipped = { 其他网盘: 0, 无链接: 0, 非影视: 0, 无片名: 0, 失效链接: 0 };
 const skippedList = [];
 
 for (const item of netdisk) {
@@ -315,6 +357,11 @@ for (const item of netdisk) {
 
   for (const share of providers) {
     const field = PROVIDER_FIELD[share.provider];
+    // 验活判定失效的链接直接跳过，别再挂到站上
+    if (isDead(share.url)) {
+      skipped.失效链接++;
+      continue;
+    }
     const row = { title, version, category, updated, ...blankLinks() };
     row[field] = share.url;
     const existed = indexByKey.has(rowKey(row));
@@ -398,6 +445,7 @@ console.log(
       聚合站网盘条数: netdisk.length,
       本次新增行: added,
       跳过: skipped,
+      历史行剔除失效: droppedExistingDead,
       被过滤样本: process.env.SYNC_DEBUG ? skippedList : undefined,
       文件总行: sorted.length,
       bytes: Buffer.byteLength(text, "utf8"),

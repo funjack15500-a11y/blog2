@@ -1,0 +1,186 @@
+{
+  "generatedAt": "2026-12-14T15:33:17.359Z",
+  "total": 36,
+  "urls": {
+    "https://pan.baidu.com/s/1OmELF4gDYrcqY4urKEKeCQ?pwd=pq9r": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1LCC1MyDgyBdiY6iTsjEqLw?pwd=cq8u": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1TbzGDa65aMpetycBnmu_qQ?pwd=srrs": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.quark.cn/s/3bce01ae2c43": {
+      "platform": "quark",
+      "reason": "41012 好友已取消了分享",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/16T-w2w5aGCLAVpcaRlgVZA?pwd=tmuf": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1MFeFeuFfGXVM81oOKByJwg?pwd=g7a5": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/17YrH9JXFsX6tAColDeSILw?pwd=6fwk": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1z7Ihlnp0813dTPLeUg6QCA?pwd=sf6p": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1aoPeiJVaKTQl8vTRjZMPDg?pwd=vkmh": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1gCc3U_RKvhbjgIsFPm_8OQ?pwd=6zvt": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.quark.cn/s/e0f567c325eb": {
+      "platform": "quark",
+      "reason": "41011 分享地址已失效",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1yF03gGtuftRKnnVi64tQaA?pwd=2wya": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/10Zsh0L6L-Pv4sMj_d8wfJw?pwd=vaj7": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.quark.cn/s/9b010126a04b": {
+      "platform": "quark",
+      "reason": "41011 分享地址已失效",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/19pyh40yh7rQJ0P2VyXlPoA?pwd=ctze": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/share/init?surl=RkKk7bccTUpseRQ0aDfQSw&pwd=css8": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1devEeyN0d9_kQsawjPGSTg?pwd=azjz": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.quark.cn/s/24c44f669c69": {
+      "platform": "quark",
+      "reason": "41012 好友已取消了分享",
+      "since": "2026-12-14"
+    },
+    "https://pan.quark.cn/s/fbaa43f10db4": {
+      "platform": "quark",
+      "reason": "41012 好友已取消了分享",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1VYxI8xVYh6IILdMJi0AnLA?pwd=m8ne": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.quark.cn/s/dfd9c109ce70": {
+      "platform": "quark",
+      "reason": "41011 分享地址已失效",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1RfWul_1n3_MHjk-mYLRGCg?pwd=xstg": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/13lI19zlB5SlsTU-fa5ARQg?pwd=f42u": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/110kS2tfzCMXGvyqsn0YUKw?pwd=rysg": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.quark.cn/s/44b93b5318ec": {
+      "platform": "quark",
+      "reason": "41011 分享地址已失效",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1DuBRQkbBt20Nler-e_q-cg?pwd=37yd": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.quark.cn/s/710a2ff3449b": {
+      "platform": "quark",
+      "reason": "41011 分享地址已失效",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1PRek-N5NLmT4AnwoCoc8qA?pwd=pcgv": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1O8S0B-MycPtoYycytEDcNg?pwd=4anu": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/19fX1ujy6p1YFYpDvxKZcUQ?pwd=cfcy": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1hcH-lOitcKYW7hkWtgtooQ?pwd=zewt": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.quark.cn/s/9d72ca7c892d": {
+      "platform": "quark",
+      "reason": "41012 好友已取消了分享",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1NOhgckyRhv5pF544eznOTA?pwd=9gm3": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1ZtUFrhkO0C1IImn8pHX1pg?pwd=qd58": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1Pbjdl6Xpyb1ZWDYE4V5L8g?pwd=wttm": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-14"
+    },
+    "https://pan.quark.cn/s/9d1ebbd3ca60": {
+      "platform": "quark",
+      "reason": "41011 分享地址已失效",
+      "since": "2026-12-14"
+    }
+  }
+}

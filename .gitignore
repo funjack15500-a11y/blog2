@@ -4,3 +4,6 @@ logs/
 tools/updates-history.json
 
 debug.log
+
+tools/link-status.json
+tools/manual-resources.before-link-check.js

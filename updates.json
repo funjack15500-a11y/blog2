@@ -1,13 +1,92 @@
 {
-  "generatedAt": "2026-12-14T14:55:30.195Z",
+  "generatedAt": "2026-12-14T15:33:23.695Z",
   "windowDays": 7,
   "site": "https://resourceai.de5.net/",
   "total": 1073,
   "changed": 272,
-  "added": 81,
-  "updated": 26,
-  "removed": 165,
+  "added": 80,
+  "updated": 28,
+  "removed": 164,
   "items": [
+    {
+      "title": "冻土追击 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/fa082734e4b1",
+        "https://pan.quark.cn/s/8b287d995817",
+        "https://pan.quark.cn/s/857f1ca5f24f"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1X8rgt2NSYuqOZnyomW-v9g?pwd=mb5y",
+        "https://pan.baidu.com/share/init?surl=X8rgt2NSYuqOZnyomW-v9g&pwd=mb5y",
+        "https://pan.baidu.com/s/1ji3625bH5Jy8aK27Pfs9fQ?pwd=8888",
+        "https://pan.baidu.com/share/init?surl=ji3625bH5Jy8aK27Pfs9fQ&pwd=8888",
+        "https://pan.baidu.com/s/1naMXZgVWXWpMfpKaRzGzLw?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-14T15:33:23.695Z"
+    },
+    {
+      "title": "后会友期 2026 1210第9期",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/70a1834cc5e8"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1C4tlW24dI50lGGUWizLmmQ?pwd=5ygp"
+      ],
+      "change": "added",
+      "at": "2026-12-14T15:33:23.695Z"
+    },
+    {
+      "title": "什么意思夫妇 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/b32649323c06",
+        "https://pan.quark.cn/s/fa411c590d57"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1qR6WYPHZJw0aFgH1cngifg?pwd=htrc",
+        "https://pan.baidu.com/share/init?surl=qR6WYPHZJw0aFgH1cngifg&pwd=htrc",
+        "https://pan.baidu.com/s/15wRHfh7Up5_hnRjuO-XesA?pwd=8888",
+        "https://pan.baidu.com/share/init?surl=5wRHfh7Up5_hnRjuO-XesA&pwd=8888",
+        "https://pan.baidu.com/s/13v96P2pyVYwyAdIA3oSsbw?pwd=6666"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-14T15:33:23.695Z"
+    },
+    {
+      "title": "喜人奇妙夜3 2026 第1期上",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/0aa1af47fd12"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1RkKk7bccTUpseRQ0aDfQSw?pwd=css8"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-14T15:33:23.695Z"
+    },
+    {
+      "title": "疾风劲草 2026 超前完结",
+      "version": "全12集",
+      "category": "网盘资源 · 影视",
+      "quark": [],
+      "baidu": [
+        "https://pan.baidu.com/s/1TUju74Yq9bNjLI1n6J1VJQ?pwd=8888",
+        "https://pan.baidu.com/share/init?surl=TUju74Yq9bNjLI1n6J1VJQ&pwd=8888"
+      ],
+      "change": "updated",
+      "prevVersion": "全12集",
+      "at": "2026-12-14T15:33:23.695Z"
+    },
     {
       "title": "后会有期 芒臻 更1210期",
       "version": "—",
@@ -454,24 +533,6 @@
       "at": "2026-12-14T10:35:17.780Z"
     },
     {
-      "title": "冻土追击 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/fa082734e4b1",
-        "https://pan.quark.cn/s/8b287d995817"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1X8rgt2NSYuqOZnyomW-v9g?pwd=mb5y",
-        "https://pan.baidu.com/share/init?surl=X8rgt2NSYuqOZnyomW-v9g&pwd=mb5y",
-        "https://pan.baidu.com/s/1ji3625bH5Jy8aK27Pfs9fQ?pwd=8888",
-        "https://pan.baidu.com/share/init?surl=ji3625bH5Jy8aK27Pfs9fQ&pwd=8888"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-14T10:35:17.780Z"
-    },
-    {
       "title": "爱上草莓的季节 2026",
       "version": "全10集",
       "category": "网盘资源 · 影视",
@@ -608,20 +669,6 @@
       ],
       "change": "updated",
       "prevVersion": "—",
-      "at": "2026-12-14T10:35:17.780Z"
-    },
-    {
-      "title": "后会友期 2026 1210第9期",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/70a1834cc5e8"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1C4tlW24dI50lGGUWizLmmQ?pwd=5ygp",
-        "https://pan.baidu.com/share/init?surl=C4tlW24dI50lGGUWizLmmQ&pwd=5ygp"
-      ],
-      "change": "removed",
       "at": "2026-12-14T10:35:17.780Z"
     },
     {
@@ -1773,27 +1820,6 @@
       "at": "2026-12-12T12:02:02.705Z"
     },
     {
-      "title": "什么意思夫妇 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/b32649323c06",
-        "https://pan.quark.cn/s/24c44f669c69",
-        "https://pan.quark.cn/s/fbaa43f10db4",
-        "https://pan.quark.cn/s/fa411c590d57"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1qR6WYPHZJw0aFgH1cngifg?pwd=htrc",
-        "https://pan.baidu.com/share/init?surl=qR6WYPHZJw0aFgH1cngifg&pwd=htrc",
-        "https://pan.baidu.com/s/15wRHfh7Up5_hnRjuO-XesA?pwd=8888",
-        "https://pan.baidu.com/share/init?surl=5wRHfh7Up5_hnRjuO-XesA&pwd=8888",
-        "https://pan.baidu.com/s/13v96P2pyVYwyAdIA3oSsbw?pwd=6666"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-12T12:02:02.705Z"
-    },
-    {
       "title": "七龙珠超：比鲁斯 2026 CR",
       "version": "更至9集 / —",
       "category": "网盘资源 · 影视",
@@ -2070,20 +2096,6 @@
       "baidu": [
         "https://pan.baidu.com/s/1SQy-g3tn9F15mPA0LPKq_Q?pwd=4c2d",
         "https://pan.baidu.com/share/init?surl=SQy-g3tn9F15mPA0LPKq_Q&pwd=4c2d"
-      ],
-      "change": "added",
-      "at": "2026-12-12T12:02:02.705Z"
-    },
-    {
-      "title": "喜人奇妙夜3 2026 第1期上",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/0aa1af47fd12"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1RkKk7bccTUpseRQ0aDfQSw?pwd=css8",
-        "https://pan.baidu.com/share/init?surl=RkKk7bccTUpseRQ0aDfQSw&pwd=css8"
       ],
       "change": "added",
       "at": "2026-12-12T12:02:02.705Z"
@@ -2532,20 +2544,6 @@
       ],
       "baidu": [
         "https://pan.baidu.com/s/1qwasA0C_1_89nRC5nipZyw?pwd=5c9s"
-      ],
-      "change": "added",
-      "at": "2026-12-12T03:33:03.972Z"
-    },
-    {
-      "title": "疾风劲草 2026 超前完结",
-      "version": "全12集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/9b010126a04b"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1TUju74Yq9bNjLI1n6J1VJQ?pwd=8888",
-        "https://pan.baidu.com/share/init?surl=TUju74Yq9bNjLI1n6J1VJQ&pwd=8888"
       ],
       "change": "added",
       "at": "2026-12-12T03:33:03.972Z"
