@@ -1,13 +1,132 @@
 {
-  "generatedAt": "2026-12-14T12:03:16.913Z",
+  "generatedAt": "2026-12-14T14:55:30.195Z",
   "windowDays": 7,
   "site": "https://resourceai.de5.net/",
   "total": 1073,
-  "changed": 271,
-  "added": 84,
-  "updated": 27,
-  "removed": 160,
+  "changed": 272,
+  "added": 81,
+  "updated": 26,
+  "removed": 165,
   "items": [
+    {
+      "title": "后会有期 芒臻 更1210期",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/283836c056ff"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/11sHRU3D4IrzH5CuxxuIftQ?pwd=rfam"
+      ],
+      "change": "removed",
+      "at": "2026-12-14T14:55:30.195Z"
+    },
+    {
+      "title": "荒野丛林 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/90df9f38fec0"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/14SNfncly10OplnKCpA990w?pwd=dt24"
+      ],
+      "change": "updated",
+      "prevVersion": "—",
+      "at": "2026-12-14T14:55:30.195Z"
+    },
+    {
+      "title": "吞噬星空",
+      "version": "207 / 200 / —",
+      "category": "国漫（周一到周日） / 网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/98f935611677",
+        "https://pan.quark.cn/s/1b5fc851b350",
+        "https://pan.quark.cn/s/7e45ebc5a1c3",
+        "https://pan.quark.cn/s/c699abb81de9",
+        "https://pan.quark.cn/s/c718c443ee0a"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1aZ0G9uQoM53S29HsSyjn5Q?pwd=6666",
+        "https://pan.baidu.com/s/1oe1eB-kdXF7GksanFQrLSA?pwd=8888",
+        "https://pan.baidu.com/share/init?surl=oe1eB-kdXF7GksanFQrLSA&pwd=8888",
+        "https://pan.baidu.com/s/1qmSVgZEgIH6EU86gRBNBCg?pwd=792j"
+      ],
+      "change": "updated",
+      "prevVersion": "207 / 200",
+      "at": "2026-12-14T14:55:30.195Z"
+    },
+    {
+      "title": "画廊主 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/6ce1e99aeaff"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1WxLTMal39rlKu-4rqKCMbg?pwd=tn9p",
+        "https://pan.baidu.com/share/init?surl=WxLTMal39rlKu-4rqKCMbg&pwd=tn9p"
+      ],
+      "change": "removed",
+      "at": "2026-12-14T14:55:30.195Z"
+    },
+    {
+      "title": "理智与情感 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/5c8accfa0f26"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1osku2yaPtnVRS-9xMpmlmw?pwd=6666"
+      ],
+      "change": "removed",
+      "at": "2026-12-14T14:55:30.195Z"
+    },
+    {
+      "title": "想你了 内嵌简英",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/b4be03423f3e"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1C82JPqFoPQ8ItAj1rg-OQw?pwd=fv8v",
+        "https://pan.baidu.com/share/init?surl=C82JPqFoPQ8ItAj1rg-OQw&pwd=fv8v"
+      ],
+      "change": "removed",
+      "at": "2026-12-14T14:55:30.195Z"
+    },
+    {
+      "title": "后会友期 2026 第9期 收藏持更",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/7baf524cf138"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/19QUBUsIwA-I29AF7D6CpSQ?pwd=6666"
+      ],
+      "change": "removed",
+      "at": "2026-12-14T14:55:30.195Z"
+    },
+    {
+      "title": "画廊主",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/23c599185e72",
+        "https://pan.quark.cn/s/6ce1e99aeaff"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1BIrC6U36IPhjGHN8XvOwEw?pwd=wo2b",
+        "https://pan.baidu.com/share/init?surl=BIrC6U36IPhjGHN8XvOwEw&pwd=wo2b",
+        "https://pan.baidu.com/s/1WxLTMal39rlKu-4rqKCMbg?pwd=tn9p",
+        "https://pan.baidu.com/share/init?surl=WxLTMal39rlKu-4rqKCMbg&pwd=tn9p"
+      ],
+      "change": "added",
+      "at": "2026-12-14T14:55:30.195Z"
+    },
     {
       "title": "灵境行者",
       "version": "—",
@@ -61,20 +180,6 @@
       ],
       "change": "updated",
       "prevVersion": "全08集 / 全8集",
-      "at": "2026-12-14T12:03:16.913Z"
-    },
-    {
-      "title": "后会有期 芒臻 更1210期",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/283836c056ff"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/11sHRU3D4IrzH5CuxxuIftQ?pwd=rfam"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
       "at": "2026-12-14T12:03:16.913Z"
     },
     {
@@ -903,21 +1008,6 @@
       "at": "2026-12-13T12:05:31.063Z"
     },
     {
-      "title": "荒野丛林 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/90df9f38fec0"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/14SNfncly10OplnKCpA990w?pwd=dt24",
-        "https://pan.baidu.com/share/init?surl=4SNfncly10OplnKCpA990w&pwd=dt24"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
-      "at": "2026-12-13T12:05:31.063Z"
-    },
-    {
       "title": "波西·杰克逊 第三季 2026 Disney+ DV",
       "version": "全08集",
       "category": "网盘资源 · 影视",
@@ -1701,19 +1791,6 @@
       ],
       "change": "updated",
       "prevVersion": "—",
-      "at": "2026-12-12T12:02:02.705Z"
-    },
-    {
-      "title": "吞噬星空",
-      "version": "207 / 200",
-      "category": "国漫（周一到周日）",
-      "quark": [
-        "https://pan.quark.cn/s/98f935611677",
-        "https://pan.quark.cn/s/1b5fc851b350"
-      ],
-      "baidu": [],
-      "change": "updated",
-      "prevVersion": "207 / 200 / —",
       "at": "2026-12-12T12:02:02.705Z"
     },
     {
@@ -2915,20 +2992,6 @@
       "at": "2026-12-11T12:08:34.917Z"
     },
     {
-      "title": "画廊主 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/6ce1e99aeaff"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1WxLTMal39rlKu-4rqKCMbg?pwd=tn9p",
-        "https://pan.baidu.com/share/init?surl=WxLTMal39rlKu-4rqKCMbg&pwd=tn9p"
-      ],
-      "change": "added",
-      "at": "2026-12-11T12:08:34.917Z"
-    },
-    {
       "title": "国学科普动画片《中国成语故事365》",
       "version": "—",
       "category": "网盘资源 · 影视",
@@ -3336,46 +3399,6 @@
         "https://pan.baidu.com/s/1l5W3ZZKTKTduNTpKwbtZ7Q?pwd=6666"
       ],
       "change": "removed",
-      "at": "2026-12-10T11:34:16.734Z"
-    },
-    {
-      "title": "理智与情感 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/5c8accfa0f26"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1osku2yaPtnVRS-9xMpmlmw?pwd=6666"
-      ],
-      "change": "added",
-      "at": "2026-12-10T11:34:16.734Z"
-    },
-    {
-      "title": "想你了 内嵌简英",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/b4be03423f3e"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1C82JPqFoPQ8ItAj1rg-OQw?pwd=fv8v",
-        "https://pan.baidu.com/share/init?surl=C82JPqFoPQ8ItAj1rg-OQw&pwd=fv8v"
-      ],
-      "change": "added",
-      "at": "2026-12-10T11:34:16.734Z"
-    },
-    {
-      "title": "后会友期 2026 第9期 收藏持更",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/7baf524cf138"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/19QUBUsIwA-I29AF7D6CpSQ?pwd=6666"
-      ],
-      "change": "added",
       "at": "2026-12-10T11:34:16.734Z"
     },
     {

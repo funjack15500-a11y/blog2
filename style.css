@@ -32,3 +32,21 @@ body{overflow-x:hidden}main,footer{position:relative;z-index:2}#starfield{positi
 #resourceTable th:nth-child(2),#resourceTable td:nth-child(2){width:104px}
 .updated-cell{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:800px){#resourceTable th:nth-child(2),#resourceTable td:nth-child(2){width:100%}}
+
+/* 资源按钮拆分：主按钮直接复制，右侧「⋯」展开完整链接 */
+.resource-split{display:inline-flex;align-items:stretch;border-radius:8px;overflow:hidden}
+.resource-split .resource-link{border-radius:8px 0 0 8px}
+.resource-more{border:0;border-left:1px solid rgba(255,255,255,.7);padding:0 8px;border-radius:0 8px 8px 0;font:700 13px/1 inherit;font-family:inherit;cursor:pointer;transition:.16s ease}
+.resource-more.quark{background:#e2f1fd;color:#1676be}
+.resource-more.baidu{background:#e4e7fd;color:#4d5fd4}
+.resource-more.aliyun{background:#ffe4d3;color:#cf5a1c}
+.resource-more:hover{filter:brightness(.96)}
+.copy-toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,14px);max-width:88vw;padding:11px 20px;border-radius:999px;background:rgba(26,22,46,.95);color:#fff;font-size:13px;font-weight:600;text-align:center;opacity:0;pointer-events:none;transition:.22s ease;z-index:120;box-shadow:0 12px 34px rgba(10,8,26,.35)}
+.copy-toast.show{opacity:1;transform:translate(-50%,0)}
+.link-row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:start;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:var(--bg);text-align:left}
+.link-tag{grid-column:1/-1;color:var(--muted);font:700 11px/1.4 inherit;letter-spacing:.04em}
+.link-text{grid-column:1;margin:0;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:11px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-all;cursor:text;-webkit-user-select:all;user-select:all}
+.link-text::selection{background:var(--primary);color:#fff}
+.link-copy{grid-column:2;padding:9px 13px;border:0;border-radius:8px;background:var(--primary);color:#fff;font:700 11px/1 inherit;font-family:inherit;cursor:pointer}
+.link-copy:hover{background:#5b4bd6}
+.link-copy.copied{background:var(--green)}
