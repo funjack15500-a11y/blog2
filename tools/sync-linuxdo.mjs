@@ -23,10 +23,15 @@ const shareKey = (url) => {
   const u = String(url || "");
   const quark = u.match(/pan\.quark\.cn\/s\/([A-Za-z0-9]+)/);
   if (quark) return `quark:${quark[1]}`;
+  // 百度短链 ID 比 surl 多一个前导 1，去掉后两种写法才能对上
+  const baiduKey = (id) => {
+    const s = String(id || "");
+    return s.length > 20 && s.startsWith("1") ? s.slice(1) : s;
+  };
   const baiduShort = u.match(/pan\.baidu\.com\/s\/([A-Za-z0-9_-]+)/);
-  if (baiduShort) return `baidu:${baiduShort[1]}`;
+  if (baiduShort) return `baidu:${baiduKey(baiduShort[1])}`;
   const baiduInit = u.match(/pan\.baidu\.com\/share\/init\?surl=([A-Za-z0-9_-]+)/);
-  if (baiduInit) return `baidu:${baiduInit[1]}`;
+  if (baiduInit) return `baidu:${baiduKey(baiduInit[1])}`;
   const aliyun = u.match(/(?:aliyundrive|alipan)\.com\/s\/([A-Za-z0-9]+)/);
   if (aliyun) return `aliyun:${aliyun[1]}`;
   return "";
