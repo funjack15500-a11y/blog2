@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T11:50:22.676Z",
-  "total": 36,
+  "generatedAt": "2026-12-15T12:02:36.146Z",
+  "total": 41,
   "urls": {
     "https://pan.baidu.com/s/1OmELF4gDYrcqY4urKEKeCQ?pwd=pq9r": {
       "platform": "baidu",
@@ -180,6 +180,31 @@
     "https://pan.quark.cn/s/9d1ebbd3ca60": {
       "platform": "quark",
       "reason": "41011 分享地址已失效",
+      "since": "2026-12-14"
+    },
+    "https://pan.baidu.com/s/1EibkS-4V9QWb1EjWk8aGoQ?pwd=trmj": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-15"
+    },
+    "https://pan.baidu.com/s/1AgPtzhkC1nuxPQaGbfPZKA?pwd=cwvc": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-15"
+    },
+    "https://pan.baidu.com/s/1sapTg1aNCX4VF1kYqn31wQ?pwd=3exf": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-15"
+    },
+    "https://pan.baidu.com/s/155Ce2siX8adBWlAi9AxeGA?pwd=q33b": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-15"
+    },
+    "https://pan.baidu.com/s/1RkKk7bccTUpseRQ0aDfQSw?pwd=css8": {
+      "platform": "baidu",
+      "reason": "同一分享已失效（HTTP 404）",
       "since": "2026-12-14"
     }
   }
