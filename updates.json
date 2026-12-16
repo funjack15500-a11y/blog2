@@ -1,13 +1,91 @@
 {
-  "generatedAt": "2026-12-16T10:58:46.543Z",
+  "generatedAt": "2026-12-16T12:04:21.696Z",
   "windowDays": 7,
   "site": "https://resourceai.de5.net/",
   "total": 1073,
   "changed": 280,
-  "added": 88,
-  "updated": 24,
+  "added": 89,
+  "updated": 23,
   "removed": 168,
   "items": [
+    {
+      "title": "克拉拉与太阳 2026",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/44318a31dd9d"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1i8odg8V5oW6JTqWQVIkPEw?pwd=614b"
+      ],
+      "change": "removed",
+      "at": "2026-12-16T12:04:21.696Z"
+    },
+    {
+      "title": "5 名为“岚”的时间 2026 AMZN DV",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/0c1f850a2392"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1xGsAw0etrKxtaTO-Ef0Zsg?pwd=6666"
+      ],
+      "change": "removed",
+      "at": "2026-12-16T12:04:21.696Z"
+    },
+    {
+      "title": "蝙蝠侠：骑士陨落 第二部 2026 MA DV",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/bbc6c8528d2a"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1DxTZlSITsDoSlGpmkTA3Fg?pwd=6666"
+      ],
+      "change": "removed",
+      "at": "2026-12-16T12:04:21.696Z"
+    },
+    {
+      "title": "5 名为“岚”的时间 2026 AMZN",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/0c1f850a2392"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1xGsAw0etrKxtaTO-Ef0Zsg?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-16T12:04:21.696Z"
+    },
+    {
+      "title": "蝙蝠侠：骑士陨落 第二部 2026 MA",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/bbc6c8528d2a"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/s/1DxTZlSITsDoSlGpmkTA3Fg?pwd=6666"
+      ],
+      "change": "added",
+      "at": "2026-12-16T12:04:21.696Z"
+    },
+    {
+      "title": "国产开源神器",
+      "version": "—",
+      "category": "网盘资源 · 影视",
+      "quark": [
+        "https://pan.quark.cn/s/fff1a96f0af2"
+      ],
+      "baidu": [
+        "https://pan.baidu.com/share/init?surl=IT2stkD7A3f32K-DtS746Q&pwd=xtef"
+      ],
+      "change": "added",
+      "at": "2026-12-16T12:04:21.696Z"
+    },
     {
       "title": "爱上草莓的季节 2026",
       "version": "全10集",
@@ -110,20 +188,6 @@
         "https://pan.baidu.com/share/init?surl=TUju74Yq9bNjLI1n6J1VJQ&pwd=8888"
       ],
       "change": "removed",
-      "at": "2026-12-16T10:58:46.543Z"
-    },
-    {
-      "title": "克拉拉与太阳 2026",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/44318a31dd9d"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1i8odg8V5oW6JTqWQVIkPEw?pwd=614b"
-      ],
-      "change": "updated",
-      "prevVersion": "—",
       "at": "2026-12-16T10:58:46.543Z"
     },
     {
@@ -438,19 +502,6 @@
       "at": "2026-12-16T10:58:46.543Z"
     },
     {
-      "title": "5 名为“岚”的时间 2026 AMZN DV",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/0c1f850a2392"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1xGsAw0etrKxtaTO-Ef0Zsg?pwd=6666"
-      ],
-      "change": "added",
-      "at": "2026-12-16T10:58:46.543Z"
-    },
-    {
       "title": "纸老虎 2026",
       "version": "—",
       "category": "网盘资源 · 影视",
@@ -532,19 +583,6 @@
       "quark": [],
       "baidu": [
         "https://pan.baidu.com/s/1yIgyrcpQ_VxHlnI0CoZj-g?pwd=3615"
-      ],
-      "change": "added",
-      "at": "2026-12-16T10:58:46.543Z"
-    },
-    {
-      "title": "蝙蝠侠：骑士陨落 第二部 2026 MA DV",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://pan.quark.cn/s/bbc6c8528d2a"
-      ],
-      "baidu": [
-        "https://pan.baidu.com/s/1DxTZlSITsDoSlGpmkTA3Fg?pwd=6666"
       ],
       "change": "added",
       "at": "2026-12-16T10:58:46.543Z"
@@ -3842,39 +3880,6 @@
       "baidu": [],
       "change": "removed",
       "at": "2026-12-10T11:34:16.734Z"
-    },
-    {
-      "title": "两京十五日 2026",
-      "version": "全26集",
-      "category": "网盘资源 · 影视",
-      "quark": [
-        "https://https://pan.quark.cn/s/51a7769352e3"
-      ],
-      "baidu": [],
-      "change": "removed",
-      "at": "2026-12-09T12:00:38.041Z"
-    },
-    {
-      "title": "我的有罪之人",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [],
-      "baidu": [
-        "https://https://pan.baidu.com/s/1a1G7Dej-Vcht_-LIs_-LaA?pwd=3rvi"
-      ],
-      "change": "removed",
-      "at": "2026-12-09T12:00:38.041Z"
-    },
-    {
-      "title": "11月29日短剧",
-      "version": "—",
-      "category": "网盘资源 · 影视",
-      "quark": [],
-      "baidu": [
-        "https://https://pan.baidu.com/s/1Gg7EPFG_q2OWjliQd2B4uQ?pwd=XYy2"
-      ],
-      "change": "removed",
-      "at": "2026-12-09T12:00:38.041Z"
     }
   ]
 }
