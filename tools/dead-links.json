@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T12:04:21.398Z",
-  "total": 45,
+  "generatedAt": "2026-12-17T11:34:18.741Z",
+  "total": 46,
   "urls": {
     "https://pan.baidu.com/s/1OmELF4gDYrcqY4urKEKeCQ?pwd=pq9r": {
       "platform": "baidu",
@@ -221,6 +221,11 @@
       "platform": "baidu",
       "reason": "HTTP 404",
       "since": "2026-12-16"
+    },
+    "https://pan.quark.cn/s/ccd4d411d569": {
+      "platform": "quark",
+      "reason": "41012 好友已取消了分享",
+      "since": "2026-12-17"
     },
     "https://pan.baidu.com/s/1RkKk7bccTUpseRQ0aDfQSw?pwd=css8": {
       "platform": "baidu",
