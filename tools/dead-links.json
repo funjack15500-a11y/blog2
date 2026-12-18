@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-18T10:06:14.245Z",
-  "total": 47,
+  "generatedAt": "2026-12-18T12:01:53.354Z",
+  "total": 49,
   "urls": {
     "https://pan.quark.cn/s/47500c20061b": {
       "platform": "quark",
       "reason": "41011 分享地址已失效",
+      "since": "2026-12-18"
+    },
+    "https://pan.quark.cn/s/1311081d34b2": {
+      "platform": "quark",
+      "reason": "41011 分享地址已失效",
+      "since": "2026-12-18"
+    },
+    "https://pan.quark.cn/s/ed21d5f7397b": {
+      "platform": "quark",
+      "reason": "41012 好友已取消了分享",
       "since": "2026-12-18"
     },
     "https://pan.baidu.com/s/1OmELF4gDYrcqY4urKEKeCQ?pwd=pq9r": {
