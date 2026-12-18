@@ -20,6 +20,5 @@ window.MANUAL_RESOURCES=[
   {title:"我们这一家",version:"投递资源",category:"动漫 · 百度网盘",updated:"2026-11-09",priority:100,baidu:"https://pan.baidu.com/s/1BiscmMNnrEkJZ7UXHXvb3A?pwd=6666"},
   {title:"我们这一家",version:"投递资源",category:"动漫 · 百度网盘",updated:"2026-11-09",priority:100,baidu:"https://pan.baidu.com/s/1H7xg4Wb3lP6Jayz5yXdbRA?pwd=6666"},
   {title:"斗破苍穹",version:"双帝之战 · 投递资源",category:"动漫 · 百度网盘",updated:"2026-11-22",priority:100,baidu:"https://pan.baidu.com/s/1LYu3QH7QeR857X4Vb4vjXA?pwd=6666"},
-  {title:"多喜一家人 2026",version:"多喜一家人 分享",category:"影视资源 · 夸克网盘",updated:"2026-12-11",priority:100,quark:"https://pan.quark.cn/s/47500c20061b"},
   {title:"云初令 2026",version:"更05集 4K 60fps 内嵌简中",category:"影视资源 · 夸克网盘",updated:"2026-12-11",priority:100,quark:"https://pan.quark.cn/s/7555cde50466"}
 ];
