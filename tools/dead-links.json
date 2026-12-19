@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:01:53.354Z",
+  "generatedAt": "2026-12-19T04:03:16.198Z",
   "total": 49,
   "urls": {
     "https://pan.quark.cn/s/47500c20061b": {
@@ -202,6 +202,11 @@
       "reason": "HTTP 404",
       "since": "2026-12-15"
     },
+    "https://pan.quark.cn/s/3fde40ea00e6": {
+      "platform": "quark",
+      "reason": "41011 分享地址已失效",
+      "since": "2026-12-19"
+    },
     "https://pan.baidu.com/s/1AgPtzhkC1nuxPQaGbfPZKA?pwd=cwvc": {
       "platform": "baidu",
       "reason": "HTTP 404",
@@ -241,11 +246,6 @@
       "platform": "quark",
       "reason": "41012 好友已取消了分享",
       "since": "2026-12-17"
-    },
-    "https://pan.baidu.com/s/1RkKk7bccTUpseRQ0aDfQSw?pwd=css8": {
-      "platform": "baidu",
-      "reason": "同一分享已失效（HTTP 404）",
-      "since": "2026-12-14"
     }
   }
 }
