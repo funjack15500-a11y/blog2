@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T12:02:23.114Z",
-  "total": 53,
+  "generatedAt": "2026-12-20T04:02:12.386Z",
+  "total": 54,
   "urls": {
     "https://pan.quark.cn/s/47500c20061b": {
       "platform": "quark",
@@ -266,6 +266,11 @@
       "platform": "baidu",
       "reason": "HTTP 404",
       "since": "2026-12-19"
+    },
+    "https://pan.baidu.com/s/1jEcJgCBf8OFKbp3_4JqbGg?pwd=d5qp": {
+      "platform": "baidu",
+      "reason": "HTTP 404",
+      "since": "2026-12-20"
     }
   }
 }
