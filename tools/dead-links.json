@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T12:00:18.290Z",
-  "total": 59,
+  "generatedAt": "2026-12-23T10:14:38.197Z",
+  "total": 60,
   "urls": {
     "https://pan.quark.cn/s/47500c20061b": {
       "platform": "quark",
@@ -286,6 +286,11 @@
       "platform": "baidu",
       "reason": "HTTP 404",
       "since": "2026-12-19"
+    },
+    "https://pan.quark.cn/s/747906585a85": {
+      "platform": "quark",
+      "reason": "41011 分享地址已失效",
+      "since": "2026-12-23"
     },
     "https://pan.baidu.com/s/1TYp7BDJNk4eSj1SklhTfPA?pwd=96j7": {
       "platform": "baidu",
